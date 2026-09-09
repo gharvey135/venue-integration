@@ -1,0 +1,122 @@
+{
+  "reservations": [
+    {
+      "id": "tl_5d307f69bbea",
+      "status": "confirmed",
+      "date": "2026-09-04",
+      "arrival_at": "2026-09-04T22:00:00-05:00",
+      "table": {
+        "id": "tbl_5318aba1",
+        "number": "11"
+      },
+      "party_size": 6,
+      "guest": {
+        "first_name": "Naomi",
+        "last_name": "Castellanos",
+        "email": "naomi.castellanos@example.com",
+        "phone": "+15125550198"
+      },
+      "deposit": {
+        "amount": 250,
+        "currency": "USD",
+        "status": "paid"
+      },
+      "minimum_spend": null,
+      "booked_by": {
+        "id": "host_01",
+        "name": "Ava Sterling"
+      },
+      "notes": null,
+      "created_at": "2026-08-31T03:00:00Z",
+      "updated_at": "2026-08-31T03:00:00Z"
+    },
+    {
+      "id": "tl_200a3cadde05",
+      "status": "confirmed",
+      "date": "2026-09-04",
+      "arrival_at": "2026-09-04T21:30:00-05:00",
+      "table": {
+        "id": "tbl_be5efd57",
+        "number": "3"
+      },
+      "party_size": 4,
+      "guest": {
+        "first_name": "Ethan",
+        "last_name": "Whitlock",
+        "email": "ethan.whitlock@example.com",
+        "phone": "+15125550155"
+      },
+      "deposit": null,
+      "minimum_spend": null,
+      "booked_by": {
+        "id": "host_02",
+        "name": "Miles Okonkwo"
+      },
+      "notes": null,
+      "created_at": "2026-08-26T02:30:00Z",
+      "updated_at": "2026-08-26T02:30:00Z"
+    },
+    {
+      "id": "tl_d04acc318e5f",
+      "status": "confirmed",
+      "date": "2026-09-04",
+      "arrival_at": "2026-09-04T23:00:00-05:00",
+      "table": {
+        "id": "tbl_d933c680",
+        "number": "22"
+      },
+      "party_size": 4,
+      "guest": {
+        "first_name": "Zara",
+        "last_name": "Haddad",
+        "email": "zara.haddad@example.com",
+        "phone": "+15125550147"
+      },
+      "deposit": null,
+      "minimum_spend": null,
+      "booked_by": {
+        "id": "host_03",
+        "name": "Chloe Fontaine"
+      },
+      "notes": null,
+      "created_at": "2026-08-26T04:00:00Z",
+      "updated_at": "2026-08-26T04:00:00Z"
+    },
+    {
+      "id": "tl_5fc031f58e06",
+      "status": "confirmed",
+      "date": "2026-09-05",
+      "arrival_at": "2026-09-05T00:00:00-05:00",
+      "table": {
+        "id": "tbl_0bcad08c",
+        "number": "12"
+      },
+      "party_size": 5,
+      "guest": {
+        "first_name": "Julian",
+        "last_name": "Moreau",
+        "email": "julian.moreau@example.com",
+        "phone": "+15125550189"
+      },
+      "deposit": {
+        "amount": 250,
+        "currency": "USD",
+        "status": "paid"
+      },
+      "minimum_spend": null,
+      "booked_by": {
+        "id": "host_01",
+        "name": "Ava Sterling"
+      },
+      "notes": null,
+      "created_at": "2026-08-28T05:00:00Z",
+      "updated_at": "2026-08-28T05:00:00Z"
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "per_page": 25,
+    "total": 4,
+    "total_pages": 1
+  }
+}

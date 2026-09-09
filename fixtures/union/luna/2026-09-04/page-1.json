@@ -1,0 +1,1815 @@
+{
+  "data": [
+    {
+      "check_id": "un_5608532b0b",
+      "check_number": 1069,
+      "status": "closed",
+      "business_date": "2026-09-04",
+      "table": {
+        "id": "tbl_e893dc75",
+        "name": "302"
+      },
+      "tab_name": null,
+      "opened_at": "2026-09-05T01:30:59Z",
+      "closed_at": "2026-09-05T02:40:58Z",
+      "guest_count": 2,
+      "employee": {
+        "id": "emp_122",
+        "display_name": "Noor H."
+      },
+      "totals": {
+        "subtotal": 11400,
+        "discounts": 0,
+        "tax": 941,
+        "service_charge": 2280,
+        "tip": 0,
+        "total": 14621
+      },
+      "items": [
+        {
+          "sku": "SKU-ROSE",
+          "name": "Rose by the glass",
+          "category": "Wine",
+          "quantity": 4,
+          "unit_price": 1500,
+          "total": 6000
+        },
+        {
+          "sku": "SKU-ESPMART",
+          "name": "Espresso martini",
+          "category": "Cocktails",
+          "quantity": 2,
+          "unit_price": 1800,
+          "total": 3600
+        },
+        {
+          "sku": "SKU-SPARK",
+          "name": "Sparkling water 750ml",
+          "category": "N/A Beverage",
+          "quantity": 2,
+          "unit_price": 900,
+          "total": 1800
+        }
+      ],
+      "payments": [
+        {
+          "type": "CARD",
+          "amount": 14621,
+          "card_brand": "AMEX",
+          "last4": "9896"
+        }
+      ]
+    },
+    {
+      "check_id": "un_b0ff839be1",
+      "check_number": 1045,
+      "status": "closed",
+      "business_date": "2026-09-04",
+      "table": {
+        "id": "tbl_1152972d",
+        "name": "103"
+      },
+      "tab_name": null,
+      "opened_at": "2026-09-05T01:35:27Z",
+      "closed_at": "2026-09-05T03:10:22Z",
+      "guest_count": 5,
+      "employee": {
+        "id": "emp_104",
+        "display_name": "Dana W."
+      },
+      "totals": {
+        "subtotal": 154700,
+        "discounts": 0,
+        "tax": 12763,
+        "service_charge": 30940,
+        "tip": 0,
+        "total": 198403
+      },
+      "items": [
+        {
+          "sku": "SKU-VEUVE",
+          "name": "Veuve Clicquot Yellow Label 750ml",
+          "category": "Champagne",
+          "quantity": 2,
+          "unit_price": 42500,
+          "total": 85000
+        },
+        {
+          "sku": "SKU-TITO",
+          "name": "Tito's Handmade 1L",
+          "category": "Vodka",
+          "quantity": 1,
+          "unit_price": 42500,
+          "total": 42500
+        },
+        {
+          "sku": "SKU-MIXER",
+          "name": "Mixer package",
+          "category": "Mixers",
+          "quantity": 2,
+          "unit_price": 7500,
+          "total": 15000
+        },
+        {
+          "sku": "SKU-PALOMA",
+          "name": "Paloma",
+          "category": "Cocktails",
+          "quantity": 6,
+          "unit_price": 1500,
+          "total": 9000
+        },
+        {
+          "sku": "SKU-REDBULL",
+          "name": "Red Bull 4-pack",
+          "category": "Mixers",
+          "quantity": 1,
+          "unit_price": 3200,
+          "total": 3200
+        }
+      ],
+      "payments": [
+        {
+          "type": "CARD",
+          "amount": 198403,
+          "card_brand": "AMEX",
+          "last4": "6496"
+        }
+      ]
+    },
+    {
+      "check_id": "un_1881ab7fe4",
+      "check_number": 1067,
+      "status": "closed",
+      "business_date": "2026-09-04",
+      "table": {
+        "id": "tbl_820221e7",
+        "name": "105"
+      },
+      "tab_name": null,
+      "opened_at": "2026-09-05T01:40:15Z",
+      "closed_at": "2026-09-05T02:45:26Z",
+      "guest_count": 4,
+      "employee": {
+        "id": "emp_104",
+        "display_name": "Dana W."
+      },
+      "totals": {
+        "subtotal": 42100,
+        "discounts": 0,
+        "tax": 3473,
+        "service_charge": 8420,
+        "tip": 0,
+        "total": 53993
+      },
+      "items": [
+        {
+          "sku": "SKU-WA_MAG",
+          "name": "Whispering Angel Rose Magnum",
+          "category": "Wine",
+          "quantity": 1,
+          "unit_price": 22500,
+          "total": 22500
+        },
+        {
+          "sku": "SKU-SPICY",
+          "name": "Spicy margarita",
+          "category": "Cocktails",
+          "quantity": 4,
+          "unit_price": 1600,
+          "total": 6400
+        },
+        {
+          "sku": "SKU-PALOMA",
+          "name": "Paloma",
+          "category": "Cocktails",
+          "quantity": 4,
+          "unit_price": 1500,
+          "total": 6000
+        },
+        {
+          "sku": "SKU-ESPMART",
+          "name": "Espresso martini",
+          "category": "Cocktails",
+          "quantity": 4,
+          "unit_price": 1800,
+          "total": 7200
+        }
+      ],
+      "payments": [
+        {
+          "type": "CARD",
+          "amount": 53993,
+          "card_brand": "VISA",
+          "last4": "6740"
+        }
+      ]
+    },
+    {
+      "check_id": "un_7683609d08",
+      "check_number": 1060,
+      "status": "closed",
+      "business_date": "2026-09-04",
+      "table": {
+        "id": "tbl_7d34c350",
+        "name": "303"
+      },
+      "tab_name": null,
+      "opened_at": "2026-09-05T02:02:37Z",
+      "closed_at": "2026-09-05T04:05:52Z",
+      "guest_count": 4,
+      "employee": {
+        "id": "emp_122",
+        "display_name": "Noor H."
+      },
+      "totals": {
+        "subtotal": 105300,
+        "discounts": 0,
+        "tax": 8687,
+        "service_charge": 21060,
+        "tip": 0,
+        "total": 135047
+      },
+      "items": [
+        {
+          "sku": "SKU-TITO",
+          "name": "Tito's Handmade 1L",
+          "category": "Vodka",
+          "quantity": 1,
+          "unit_price": 42500,
+          "total": 42500
+        },
+        {
+          "sku": "SKU-WA_MAG",
+          "name": "Whispering Angel Rose Magnum",
+          "category": "Wine",
+          "quantity": 1,
+          "unit_price": 22500,
+          "total": 22500
+        },
+        {
+          "sku": "SKU-MIXER",
+          "name": "Mixer package",
+          "category": "Mixers",
+          "quantity": 1,
+          "unit_price": 7500,
+          "total": 7500
+        },
+        {
+          "sku": "SKU-REDBULL",
+          "name": "Red Bull 4-pack",
+          "category": "Mixers",
+          "quantity": 1,
+          "unit_price": 3200,
+          "total": 3200
+        },
+        {
+          "sku": "SKU-PALOMA",
+          "name": "Paloma",
+          "category": "Cocktails",
+          "quantity": 8,
+          "unit_price": 1500,
+          "total": 12000
+        },
+        {
+          "sku": "SKU-ESPMART",
+          "name": "Espresso martini",
+          "category": "Cocktails",
+          "quantity": 6,
+          "unit_price": 1800,
+          "total": 10800
+        },
+        {
+          "sku": "SKU-OLDF",
+          "name": "Old fashioned",
+          "category": "Cocktails",
+          "quantity": 4,
+          "unit_price": 1700,
+          "total": 6800
+        }
+      ],
+      "payments": [
+        {
+          "type": "CARD",
+          "amount": 135047,
+          "card_brand": "VISA",
+          "last4": "4810"
+        }
+      ]
+    },
+    {
+      "check_id": "un_ba293fb358",
+      "check_number": 1049,
+      "status": "closed",
+      "business_date": "2026-09-04",
+      "table": {
+        "id": "tbl_ff9bb61a",
+        "name": "201"
+      },
+      "tab_name": null,
+      "opened_at": "2026-09-05T02:03:51Z",
+      "closed_at": "2026-09-05T04:15:34Z",
+      "guest_count": 6,
+      "employee": {
+        "id": "emp_117",
+        "display_name": "Rafael M."
+      },
+      "totals": {
+        "subtotal": 261400,
+        "discounts": 0,
+        "tax": 21566,
+        "service_charge": 52280,
+        "tip": 0,
+        "total": 335246
+      },
+      "items": [
+        {
+          "sku": "SKU-VEUVE",
+          "name": "Veuve Clicquot Yellow Label 750ml",
+          "category": "Champagne",
+          "quantity": 2,
+          "unit_price": 42500,
+          "total": 85000
+        },
+        {
+          "sku": "SKU-GG",
+          "name": "Grey Goose 1L",
+          "category": "Vodka",
+          "quantity": 2,
+          "unit_price": 55000,
+          "total": 110000
+        },
+        {
+          "sku": "SKU-WA_MAG",
+          "name": "Whispering Angel Rose Magnum",
+          "category": "Wine",
+          "quantity": 2,
+          "unit_price": 22500,
+          "total": 45000
+        },
+        {
+          "sku": "SKU-MIXER",
+          "name": "Mixer package",
+          "category": "Mixers",
+          "quantity": 2,
+          "unit_price": 7500,
+          "total": 15000
+        },
+        {
+          "sku": "SKU-REDBULL",
+          "name": "Red Bull 4-pack",
+          "category": "Mixers",
+          "quantity": 2,
+          "unit_price": 3200,
+          "total": 6400
+        }
+      ],
+      "payments": [
+        {
+          "type": "DEPOSIT",
+          "amount": 25000,
+          "reference": "TableList tl_45b1cc178c06"
+        },
+        {
+          "type": "CARD",
+          "amount": 310246,
+          "card_brand": "MASTERCARD",
+          "last4": "4768"
+        }
+      ]
+    },
+    {
+      "check_id": "un_34c33cc5a3",
+      "check_number": 1056,
+      "status": "closed",
+      "business_date": "2026-09-04",
+      "table": {
+        "id": "tbl_5ff4f80b",
+        "name": "204"
+      },
+      "tab_name": null,
+      "opened_at": "2026-09-05T02:05:29Z",
+      "closed_at": "2026-09-05T04:10:24Z",
+      "guest_count": 4,
+      "employee": {
+        "id": "emp_117",
+        "display_name": "Rafael M."
+      },
+      "totals": {
+        "subtotal": 184700,
+        "discounts": 0,
+        "tax": 15238,
+        "service_charge": 36940,
+        "tip": 0,
+        "total": 236878
+      },
+      "items": [
+        {
+          "sku": "SKU-BELV",
+          "name": "Belvedere 1L",
+          "category": "Vodka",
+          "quantity": 1,
+          "unit_price": 50000,
+          "total": 50000
+        },
+        {
+          "sku": "SKU-VEUVE",
+          "name": "Veuve Clicquot Yellow Label 750ml",
+          "category": "Champagne",
+          "quantity": 1,
+          "unit_price": 42500,
+          "total": 42500
+        },
+        {
+          "sku": "SKU-TITO",
+          "name": "Tito's Handmade 1L",
+          "category": "Vodka",
+          "quantity": 1,
+          "unit_price": 42500,
+          "total": 42500
+        },
+        {
+          "sku": "SKU-WA_MAG",
+          "name": "Whispering Angel Rose Magnum",
+          "category": "Wine",
+          "quantity": 1,
+          "unit_price": 22500,
+          "total": 22500
+        },
+        {
+          "sku": "SKU-MIXER",
+          "name": "Mixer package",
+          "category": "Mixers",
+          "quantity": 2,
+          "unit_price": 7500,
+          "total": 15000
+        },
+        {
+          "sku": "SKU-REDBULL",
+          "name": "Red Bull 4-pack",
+          "category": "Mixers",
+          "quantity": 1,
+          "unit_price": 3200,
+          "total": 3200
+        },
+        {
+          "sku": "SKU-ROSE",
+          "name": "Rose by the glass",
+          "category": "Wine",
+          "quantity": 6,
+          "unit_price": 1500,
+          "total": 9000
+        }
+      ],
+      "payments": [
+        {
+          "type": "CARD",
+          "amount": 236878,
+          "card_brand": "MASTERCARD",
+          "last4": "4218"
+        }
+      ]
+    },
+    {
+      "check_id": "un_56570d1795",
+      "check_number": 1071,
+      "status": "closed",
+      "business_date": "2026-09-04",
+      "table": null,
+      "tab_name": "Bar - Kyle",
+      "opened_at": "2026-09-05T02:10:55Z",
+      "closed_at": "2026-09-05T03:30:18Z",
+      "guest_count": 2,
+      "employee": {
+        "id": "emp_140",
+        "display_name": "Jordan P."
+      },
+      "totals": {
+        "subtotal": 9000,
+        "discounts": 0,
+        "tax": 743,
+        "service_charge": 0,
+        "tip": 1800,
+        "total": 11543
+      },
+      "items": [
+        {
+          "sku": "SKU-ESPMART",
+          "name": "Espresso martini",
+          "category": "Cocktails",
+          "quantity": 4,
+          "unit_price": 1800,
+          "total": 7200
+        },
+        {
+          "sku": "SKU-DRAFT",
+          "name": "Draft lager",
+          "category": "Beer",
+          "quantity": 2,
+          "unit_price": 900,
+          "total": 1800
+        }
+      ],
+      "payments": [
+        {
+          "type": "CARD",
+          "amount": 11543,
+          "card_brand": "AMEX",
+          "last4": "2188"
+        }
+      ]
+    },
+    {
+      "check_id": "un_8e4eb22537",
+      "check_number": 1072,
+      "status": "closed",
+      "business_date": "2026-09-04",
+      "table": null,
+      "tab_name": "Bar - Renee",
+      "opened_at": "2026-09-05T02:25:13Z",
+      "closed_at": "2026-09-05T04:05:08Z",
+      "guest_count": 3,
+      "employee": {
+        "id": "emp_140",
+        "display_name": "Jordan P."
+      },
+      "totals": {
+        "subtotal": 15000,
+        "discounts": 0,
+        "tax": 1238,
+        "service_charge": 0,
+        "tip": 2700,
+        "total": 18938
+      },
+      "items": [
+        {
+          "sku": "SKU-SPICY",
+          "name": "Spicy margarita",
+          "category": "Cocktails",
+          "quantity": 6,
+          "unit_price": 1600,
+          "total": 9600
+        },
+        {
+          "sku": "SKU-SHOT",
+          "name": "Casamigos shot",
+          "category": "Shots",
+          "quantity": 3,
+          "unit_price": 1800,
+          "total": 5400
+        }
+      ],
+      "payments": [
+        {
+          "type": "CARD",
+          "amount": 18938,
+          "card_brand": "MASTERCARD",
+          "last4": "9730"
+        }
+      ]
+    },
+    {
+      "check_id": "un_12828eef27",
+      "check_number": 1043,
+      "status": "closed",
+      "business_date": "2026-09-04",
+      "table": {
+        "id": "tbl_cbbbdd86",
+        "name": "102"
+      },
+      "tab_name": null,
+      "opened_at": "2026-09-05T02:28:03Z",
+      "closed_at": "2026-09-05T04:35:50Z",
+      "guest_count": 6,
+      "employee": {
+        "id": "emp_104",
+        "display_name": "Dana W."
+      },
+      "totals": {
+        "subtotal": 413900,
+        "discounts": 0,
+        "tax": 34147,
+        "service_charge": 82780,
+        "tip": 0,
+        "total": 530827
+      },
+      "items": [
+        {
+          "sku": "SKU-DOM",
+          "name": "Dom Perignon Brut 750ml",
+          "category": "Champagne",
+          "quantity": 1,
+          "unit_price": 85000,
+          "total": 85000
+        },
+        {
+          "sku": "SKU-DJ1942",
+          "name": "Don Julio 1942 750ml",
+          "category": "Tequila",
+          "quantity": 2,
+          "unit_price": 95000,
+          "total": 190000
+        },
+        {
+          "sku": "SKU-GG",
+          "name": "Grey Goose 1L",
+          "category": "Vodka",
+          "quantity": 2,
+          "unit_price": 55000,
+          "total": 110000
+        },
+        {
+          "sku": "SKU-MIXER",
+          "name": "Mixer package",
+          "category": "Mixers",
+          "quantity": 3,
+          "unit_price": 7500,
+          "total": 22500
+        },
+        {
+          "sku": "SKU-REDBULL",
+          "name": "Red Bull 4-pack",
+          "category": "Mixers",
+          "quantity": 2,
+          "unit_price": 3200,
+          "total": 6400
+        }
+      ],
+      "payments": [
+        {
+          "type": "DEPOSIT",
+          "amount": 50000,
+          "reference": "TableList tl_455fdb1b593c"
+        },
+        {
+          "type": "CARD",
+          "amount": 480827,
+          "card_brand": "AMEX",
+          "last4": "9876"
+        }
+      ]
+    },
+    {
+      "check_id": "un_dec51b39bd",
+      "check_number": 1054,
+      "status": "closed",
+      "business_date": "2026-09-04",
+      "table": {
+        "id": "tbl_263cb85c",
+        "name": "203"
+      },
+      "tab_name": null,
+      "opened_at": "2026-09-05T02:33:33Z",
+      "closed_at": "2026-09-05T04:15:00Z",
+      "guest_count": 5,
+      "employee": {
+        "id": "emp_117",
+        "display_name": "Rafael M."
+      },
+      "totals": {
+        "subtotal": 216000,
+        "discounts": 0,
+        "tax": 17820,
+        "service_charge": 43200,
+        "tip": 0,
+        "total": 277020
+      },
+      "items": [
+        {
+          "sku": "SKU-PATRON",
+          "name": "Patron Silver 1L",
+          "category": "Tequila",
+          "quantity": 2,
+          "unit_price": 50000,
+          "total": 100000
+        },
+        {
+          "sku": "SKU-VEUVE",
+          "name": "Veuve Clicquot Yellow Label 750ml",
+          "category": "Champagne",
+          "quantity": 2,
+          "unit_price": 42500,
+          "total": 85000
+        },
+        {
+          "sku": "SKU-MIXER",
+          "name": "Mixer package",
+          "category": "Mixers",
+          "quantity": 2,
+          "unit_price": 7500,
+          "total": 15000
+        },
+        {
+          "sku": "SKU-REDBULL",
+          "name": "Red Bull 4-pack",
+          "category": "Mixers",
+          "quantity": 2,
+          "unit_price": 3200,
+          "total": 6400
+        },
+        {
+          "sku": "SKU-SPICY",
+          "name": "Spicy margarita",
+          "category": "Cocktails",
+          "quantity": 6,
+          "unit_price": 1600,
+          "total": 9600
+        }
+      ],
+      "payments": [
+        {
+          "type": "DEPOSIT",
+          "amount": 25000,
+          "reference": "TableList tl_0d79e2279189"
+        },
+        {
+          "type": "CARD",
+          "amount": 252020,
+          "card_brand": "MASTERCARD",
+          "last4": "1462"
+        }
+      ]
+    },
+    {
+      "check_id": "un_516b12e3e0",
+      "check_number": 1057,
+      "status": "closed",
+      "business_date": "2026-09-04",
+      "table": {
+        "id": "tbl_efc6edee",
+        "name": "301"
+      },
+      "tab_name": null,
+      "opened_at": "2026-09-05T02:34:19Z",
+      "closed_at": "2026-09-05T04:40:14Z",
+      "guest_count": 6,
+      "employee": {
+        "id": "emp_122",
+        "display_name": "Noor H."
+      },
+      "totals": {
+        "subtotal": 164900,
+        "discounts": 0,
+        "tax": 13604,
+        "service_charge": 32980,
+        "tip": 0,
+        "total": 211484
+      },
+      "items": [
+        {
+          "sku": "SKU-CASA",
+          "name": "Casamigos Blanco 1L",
+          "category": "Tequila",
+          "quantity": 1,
+          "unit_price": 52500,
+          "total": 52500
+        },
+        {
+          "sku": "SKU-VEUVE",
+          "name": "Veuve Clicquot Yellow Label 750ml",
+          "category": "Champagne",
+          "quantity": 1,
+          "unit_price": 42500,
+          "total": 42500
+        },
+        {
+          "sku": "SKU-TITO",
+          "name": "Tito's Handmade 1L",
+          "category": "Vodka",
+          "quantity": 1,
+          "unit_price": 42500,
+          "total": 42500
+        },
+        {
+          "sku": "SKU-MIXER",
+          "name": "Mixer package",
+          "category": "Mixers",
+          "quantity": 2,
+          "unit_price": 7500,
+          "total": 15000
+        },
+        {
+          "sku": "SKU-REDBULL",
+          "name": "Red Bull 4-pack",
+          "category": "Mixers",
+          "quantity": 2,
+          "unit_price": 3200,
+          "total": 6400
+        },
+        {
+          "sku": "SKU-PALOMA",
+          "name": "Paloma",
+          "category": "Cocktails",
+          "quantity": 4,
+          "unit_price": 1500,
+          "total": 6000
+        }
+      ],
+      "payments": [
+        {
+          "type": "DEPOSIT",
+          "amount": 25000,
+          "reference": "TableList tl_d1d28553ca59"
+        },
+        {
+          "type": "CARD",
+          "amount": 186484,
+          "card_brand": "MASTERCARD",
+          "last4": "1912"
+        }
+      ]
+    },
+    {
+      "check_id": "un_61b31575a5",
+      "check_number": 1064,
+      "status": "closed",
+      "business_date": "2026-09-04",
+      "table": {
+        "id": "tbl_22f3c479",
+        "name": "402"
+      },
+      "tab_name": null,
+      "opened_at": "2026-09-05T02:36:41Z",
+      "closed_at": "2026-09-05T03:41:16Z",
+      "guest_count": 2,
+      "employee": {
+        "id": "emp_131",
+        "display_name": "Kelsey R."
+      },
+      "totals": {
+        "subtotal": 55900,
+        "discounts": 0,
+        "tax": 4612,
+        "service_charge": 11180,
+        "tip": 0,
+        "total": 71692
+      },
+      "items": [
+        {
+          "sku": "SKU-WA_MAG",
+          "name": "Whispering Angel Rose Magnum",
+          "category": "Wine",
+          "quantity": 1,
+          "unit_price": 22500,
+          "total": 22500
+        },
+        {
+          "sku": "SKU-ROSE",
+          "name": "Rose by the glass",
+          "category": "Wine",
+          "quantity": 4,
+          "unit_price": 1500,
+          "total": 6000
+        },
+        {
+          "sku": "SKU-ESPMART",
+          "name": "Espresso martini",
+          "category": "Cocktails",
+          "quantity": 6,
+          "unit_price": 1800,
+          "total": 10800
+        },
+        {
+          "sku": "SKU-OLDF",
+          "name": "Old fashioned",
+          "category": "Cocktails",
+          "quantity": 6,
+          "unit_price": 1700,
+          "total": 10200
+        },
+        {
+          "sku": "SKU-SPICY",
+          "name": "Spicy margarita",
+          "category": "Cocktails",
+          "quantity": 4,
+          "unit_price": 1600,
+          "total": 6400
+        }
+      ],
+      "payments": [
+        {
+          "type": "CARD",
+          "amount": 71692,
+          "card_brand": "VISA",
+          "last4": "9682"
+        }
+      ]
+    },
+    {
+      "check_id": "un_fc32a5435c",
+      "check_number": 1073,
+      "status": "closed",
+      "business_date": "2026-09-04",
+      "table": null,
+      "tab_name": "Bar - Devin",
+      "opened_at": "2026-09-05T02:50:07Z",
+      "closed_at": "2026-09-05T03:40:46Z",
+      "guest_count": 1,
+      "employee": {
+        "id": "emp_142",
+        "display_name": "Tessa L."
+      },
+      "totals": {
+        "subtotal": 5100,
+        "discounts": 0,
+        "tax": 421,
+        "service_charge": 0,
+        "tip": 1020,
+        "total": 6541
+      },
+      "items": [
+        {
+          "sku": "SKU-OLDF",
+          "name": "Old fashioned",
+          "category": "Cocktails",
+          "quantity": 3,
+          "unit_price": 1700,
+          "total": 5100
+        }
+      ],
+      "payments": [
+        {
+          "type": "CARD",
+          "amount": 6541,
+          "card_brand": "MASTERCARD",
+          "last4": "5192"
+        }
+      ]
+    },
+    {
+      "check_id": "un_6f91df1fcf",
+      "check_number": 1051,
+      "status": "closed",
+      "business_date": "2026-09-04",
+      "table": {
+        "id": "tbl_0a6f8eb1",
+        "name": "202"
+      },
+      "tab_name": null,
+      "opened_at": "2026-09-05T03:02:59Z",
+      "closed_at": "2026-09-05T05:05:54Z",
+      "guest_count": 4,
+      "employee": {
+        "id": "emp_117",
+        "display_name": "Rafael M."
+      },
+      "totals": {
+        "subtotal": 202400,
+        "discounts": 0,
+        "tax": 16698,
+        "service_charge": 40480,
+        "tip": 0,
+        "total": 259578
+      },
+      "items": [
+        {
+          "sku": "SKU-GG",
+          "name": "Grey Goose 1L",
+          "category": "Vodka",
+          "quantity": 2,
+          "unit_price": 55000,
+          "total": 110000
+        },
+        {
+          "sku": "SKU-VEUVE",
+          "name": "Veuve Clicquot Yellow Label 750ml",
+          "category": "Champagne",
+          "quantity": 1,
+          "unit_price": 42500,
+          "total": 42500
+        },
+        {
+          "sku": "SKU-WA_MAG",
+          "name": "Whispering Angel Rose Magnum",
+          "category": "Wine",
+          "quantity": 1,
+          "unit_price": 22500,
+          "total": 22500
+        },
+        {
+          "sku": "SKU-MIXER",
+          "name": "Mixer package",
+          "category": "Mixers",
+          "quantity": 2,
+          "unit_price": 7500,
+          "total": 15000
+        },
+        {
+          "sku": "SKU-REDBULL",
+          "name": "Red Bull 4-pack",
+          "category": "Mixers",
+          "quantity": 2,
+          "unit_price": 3200,
+          "total": 6400
+        },
+        {
+          "sku": "SKU-PALOMA",
+          "name": "Paloma",
+          "category": "Cocktails",
+          "quantity": 4,
+          "unit_price": 1500,
+          "total": 6000
+        }
+      ],
+      "payments": [
+        {
+          "type": "DEPOSIT",
+          "amount": 25000,
+          "reference": "TableList tl_de13ae9f6889"
+        },
+        {
+          "type": "CARD",
+          "amount": 234578,
+          "card_brand": "AMEX",
+          "last4": "2828"
+        }
+      ]
+    },
+    {
+      "check_id": "un_9e0aa2e768",
+      "check_number": 1063,
+      "status": "closed",
+      "business_date": "2026-09-04",
+      "table": {
+        "id": "tbl_ced5d902",
+        "name": "401"
+      },
+      "tab_name": null,
+      "opened_at": "2026-09-05T03:03:55Z",
+      "closed_at": "2026-09-05T04:45:58Z",
+      "guest_count": 4,
+      "employee": {
+        "id": "emp_131",
+        "display_name": "Kelsey R."
+      },
+      "totals": {
+        "subtotal": 64000,
+        "discounts": 0,
+        "tax": 5280,
+        "service_charge": 12800,
+        "tip": 0,
+        "total": 82080
+      },
+      "items": [
+        {
+          "sku": "SKU-TITO",
+          "name": "Tito's Handmade 1L",
+          "category": "Vodka",
+          "quantity": 1,
+          "unit_price": 42500,
+          "total": 42500
+        },
+        {
+          "sku": "SKU-MIXER",
+          "name": "Mixer package",
+          "category": "Mixers",
+          "quantity": 1,
+          "unit_price": 7500,
+          "total": 7500
+        },
+        {
+          "sku": "SKU-REDBULL",
+          "name": "Red Bull 4-pack",
+          "category": "Mixers",
+          "quantity": 1,
+          "unit_price": 3200,
+          "total": 3200
+        },
+        {
+          "sku": "SKU-ESPMART",
+          "name": "Espresso martini",
+          "category": "Cocktails",
+          "quantity": 6,
+          "unit_price": 1800,
+          "total": 10800
+        }
+      ],
+      "payments": [
+        {
+          "type": "CARD",
+          "amount": 82080,
+          "card_brand": "AMEX",
+          "last4": "1308"
+        }
+      ]
+    },
+    {
+      "check_id": "un_45de7a8764",
+      "check_number": 1047,
+      "status": "closed",
+      "business_date": "2026-09-04",
+      "table": {
+        "id": "tbl_820221e7",
+        "name": "105"
+      },
+      "tab_name": null,
+      "opened_at": "2026-09-05T03:04:27Z",
+      "closed_at": "2026-09-05T04:55:06Z",
+      "guest_count": 8,
+      "employee": {
+        "id": "emp_104",
+        "display_name": "Dana W."
+      },
+      "totals": {
+        "subtotal": 373900,
+        "discounts": 0,
+        "tax": 30847,
+        "service_charge": 74780,
+        "tip": 0,
+        "total": 479527
+      },
+      "items": [
+        {
+          "sku": "SKU-DOM",
+          "name": "Dom Perignon Brut 750ml",
+          "category": "Champagne",
+          "quantity": 1,
+          "unit_price": 85000,
+          "total": 85000
+        },
+        {
+          "sku": "SKU-BELV",
+          "name": "Belvedere 1L",
+          "category": "Vodka",
+          "quantity": 2,
+          "unit_price": 50000,
+          "total": 100000
+        },
+        {
+          "sku": "SKU-CASA",
+          "name": "Casamigos Blanco 1L",
+          "category": "Tequila",
+          "quantity": 2,
+          "unit_price": 52500,
+          "total": 105000
+        },
+        {
+          "sku": "SKU-HENN",
+          "name": "Hennessy VS 1L",
+          "category": "Cognac",
+          "quantity": 1,
+          "unit_price": 55000,
+          "total": 55000
+        },
+        {
+          "sku": "SKU-MIXER",
+          "name": "Mixer package",
+          "category": "Mixers",
+          "quantity": 3,
+          "unit_price": 7500,
+          "total": 22500
+        },
+        {
+          "sku": "SKU-REDBULL",
+          "name": "Red Bull 4-pack",
+          "category": "Mixers",
+          "quantity": 2,
+          "unit_price": 3200,
+          "total": 6400
+        }
+      ],
+      "payments": [
+        {
+          "type": "DEPOSIT",
+          "amount": 50000,
+          "reference": "TableList tl_5c2fc22be86b"
+        },
+        {
+          "type": "CARD",
+          "amount": 429527,
+          "card_brand": "VISA",
+          "last4": "9508"
+        }
+      ]
+    },
+    {
+      "check_id": "un_3a5a1083b2",
+      "check_number": 1041,
+      "status": "closed",
+      "business_date": "2026-09-04",
+      "table": {
+        "id": "tbl_4acd9803",
+        "name": "101"
+      },
+      "tab_name": null,
+      "opened_at": "2026-09-05T03:05:35Z",
+      "closed_at": "2026-09-05T05:20:22Z",
+      "guest_count": 8,
+      "employee": {
+        "id": "emp_104",
+        "display_name": "Dana W."
+      },
+      "totals": {
+        "subtotal": 562800,
+        "discounts": 0,
+        "tax": 46431,
+        "service_charge": 112560,
+        "tip": 0,
+        "total": 721791
+      },
+      "items": [
+        {
+          "sku": "SKU-DOM",
+          "name": "Dom Perignon Brut 750ml",
+          "category": "Champagne",
+          "quantity": 2,
+          "unit_price": 85000,
+          "total": 170000
+        },
+        {
+          "sku": "SKU-GG",
+          "name": "Grey Goose 1L",
+          "category": "Vodka",
+          "quantity": 2,
+          "unit_price": 55000,
+          "total": 110000
+        },
+        {
+          "sku": "SKU-DJ1942",
+          "name": "Don Julio 1942 750ml",
+          "category": "Tequila",
+          "quantity": 2,
+          "unit_price": 95000,
+          "total": 190000
+        },
+        {
+          "sku": "SKU-BELV",
+          "name": "Belvedere 1L",
+          "category": "Vodka",
+          "quantity": 1,
+          "unit_price": 50000,
+          "total": 50000
+        },
+        {
+          "sku": "SKU-MIXER",
+          "name": "Mixer package",
+          "category": "Mixers",
+          "quantity": 4,
+          "unit_price": 7500,
+          "total": 30000
+        },
+        {
+          "sku": "SKU-REDBULL",
+          "name": "Red Bull 4-pack",
+          "category": "Mixers",
+          "quantity": 4,
+          "unit_price": 3200,
+          "total": 12800
+        }
+      ],
+      "payments": [
+        {
+          "type": "DEPOSIT",
+          "amount": 100000,
+          "reference": "TableList tl_ce5059136cdc"
+        },
+        {
+          "type": "CARD",
+          "amount": 621791,
+          "card_brand": "AMEX",
+          "last4": "2256"
+        }
+      ]
+    },
+    {
+      "check_id": "un_cbe8934fa4",
+      "check_number": 1059,
+      "status": "closed",
+      "business_date": "2026-09-04",
+      "table": {
+        "id": "tbl_e893dc75",
+        "name": "302"
+      },
+      "tab_name": null,
+      "opened_at": "2026-09-05T03:06:11Z",
+      "closed_at": "2026-09-05T04:58:50Z",
+      "guest_count": 4,
+      "employee": {
+        "id": "emp_122",
+        "display_name": "Noor H."
+      },
+      "totals": {
+        "subtotal": 120300,
+        "discounts": 0,
+        "tax": 9925,
+        "service_charge": 24060,
+        "tip": 0,
+        "total": 154285
+      },
+      "items": [
+        {
+          "sku": "SKU-BELV",
+          "name": "Belvedere 1L",
+          "category": "Vodka",
+          "quantity": 1,
+          "unit_price": 50000,
+          "total": 50000
+        },
+        {
+          "sku": "SKU-VEUVE",
+          "name": "Veuve Clicquot Yellow Label 750ml",
+          "category": "Champagne",
+          "quantity": 1,
+          "unit_price": 42500,
+          "total": 42500
+        },
+        {
+          "sku": "SKU-MIXER",
+          "name": "Mixer package",
+          "category": "Mixers",
+          "quantity": 2,
+          "unit_price": 7500,
+          "total": 15000
+        },
+        {
+          "sku": "SKU-REDBULL",
+          "name": "Red Bull 4-pack",
+          "category": "Mixers",
+          "quantity": 1,
+          "unit_price": 3200,
+          "total": 3200
+        },
+        {
+          "sku": "SKU-SPICY",
+          "name": "Spicy margarita",
+          "category": "Cocktails",
+          "quantity": 6,
+          "unit_price": 1600,
+          "total": 9600
+        }
+      ],
+      "payments": [
+        {
+          "type": "CARD",
+          "amount": 154285,
+          "card_brand": "VISA",
+          "last4": "4620"
+        }
+      ]
+    },
+    {
+      "check_id": "un_1aa6a1f1cb",
+      "check_number": 1074,
+      "status": "closed",
+      "business_date": "2026-09-04",
+      "table": null,
+      "tab_name": "Bar - Alexis",
+      "opened_at": "2026-09-05T03:15:57Z",
+      "closed_at": "2026-09-05T05:10:04Z",
+      "guest_count": 2,
+      "employee": {
+        "id": "emp_142",
+        "display_name": "Tessa L."
+      },
+      "totals": {
+        "subtotal": 13200,
+        "discounts": 0,
+        "tax": 1089,
+        "service_charge": 0,
+        "tip": 2904,
+        "total": 17193
+      },
+      "items": [
+        {
+          "sku": "SKU-VSODA",
+          "name": "Vodka soda",
+          "category": "Cocktails",
+          "quantity": 6,
+          "unit_price": 1300,
+          "total": 7800
+        },
+        {
+          "sku": "SKU-SHOT",
+          "name": "Casamigos shot",
+          "category": "Shots",
+          "quantity": 2,
+          "unit_price": 1800,
+          "total": 3600
+        },
+        {
+          "sku": "SKU-DRAFT",
+          "name": "Draft lager",
+          "category": "Beer",
+          "quantity": 2,
+          "unit_price": 900,
+          "total": 1800
+        }
+      ],
+      "payments": [
+        {
+          "type": "CARD",
+          "amount": 17193,
+          "card_brand": "MASTERCARD",
+          "last4": "9806"
+        }
+      ]
+    },
+    {
+      "check_id": "un_2dfefae9ab",
+      "check_number": 1062,
+      "status": "closed",
+      "business_date": "2026-09-04",
+      "table": {
+        "id": "tbl_b0bebe6f",
+        "name": "304"
+      },
+      "tab_name": null,
+      "opened_at": "2026-09-05T03:33:53Z",
+      "closed_at": "2026-09-05T05:10:20Z",
+      "guest_count": 4,
+      "employee": {
+        "id": "emp_122",
+        "display_name": "Noor H."
+      },
+      "totals": {
+        "subtotal": 102000,
+        "discounts": 0,
+        "tax": 8415,
+        "service_charge": 20400,
+        "tip": 0,
+        "total": 130815
+      },
+      "items": [
+        {
+          "sku": "SKU-PATRON",
+          "name": "Patron Silver 1L",
+          "category": "Tequila",
+          "quantity": 1,
+          "unit_price": 50000,
+          "total": 50000
+        },
+        {
+          "sku": "SKU-WA_MAG",
+          "name": "Whispering Angel Rose Magnum",
+          "category": "Wine",
+          "quantity": 1,
+          "unit_price": 22500,
+          "total": 22500
+        },
+        {
+          "sku": "SKU-MIXER",
+          "name": "Mixer package",
+          "category": "Mixers",
+          "quantity": 1,
+          "unit_price": 7500,
+          "total": 7500
+        },
+        {
+          "sku": "SKU-REDBULL",
+          "name": "Red Bull 4-pack",
+          "category": "Mixers",
+          "quantity": 1,
+          "unit_price": 3200,
+          "total": 3200
+        },
+        {
+          "sku": "SKU-SPICY",
+          "name": "Spicy margarita",
+          "category": "Cocktails",
+          "quantity": 8,
+          "unit_price": 1600,
+          "total": 12800
+        },
+        {
+          "sku": "SKU-PALOMA",
+          "name": "Paloma",
+          "category": "Cocktails",
+          "quantity": 4,
+          "unit_price": 1500,
+          "total": 6000
+        }
+      ],
+      "payments": [
+        {
+          "type": "CARD",
+          "amount": 130815,
+          "card_brand": "VISA",
+          "last4": "2166"
+        }
+      ]
+    },
+    {
+      "check_id": "un_d69827afa2",
+      "check_number": 1075,
+      "status": "closed",
+      "business_date": "2026-09-04",
+      "table": null,
+      "tab_name": "Bar - Sam",
+      "opened_at": "2026-09-05T03:40:35Z",
+      "closed_at": "2026-09-05T04:50:02Z",
+      "guest_count": 2,
+      "employee": {
+        "id": "emp_140",
+        "display_name": "Jordan P."
+      },
+      "totals": {
+        "subtotal": 9000,
+        "discounts": 1500,
+        "tax": 619,
+        "service_charge": 0,
+        "tip": 1500,
+        "total": 9619
+      },
+      "items": [
+        {
+          "sku": "SKU-PALOMA",
+          "name": "Paloma",
+          "category": "Cocktails",
+          "quantity": 4,
+          "unit_price": 1500,
+          "total": 6000
+        },
+        {
+          "sku": "SKU-ROSE",
+          "name": "Rose by the glass",
+          "category": "Wine",
+          "quantity": 2,
+          "unit_price": 1500,
+          "total": 3000
+        }
+      ],
+      "payments": [
+        {
+          "type": "CARD",
+          "amount": 9619,
+          "card_brand": "AMEX",
+          "last4": "8252"
+        }
+      ]
+    },
+    {
+      "check_id": "un_348a8a1396",
+      "check_number": 1065,
+      "status": "closed",
+      "business_date": "2026-09-04",
+      "table": {
+        "id": "tbl_52e92384",
+        "name": "403"
+      },
+      "tab_name": null,
+      "opened_at": "2026-09-05T04:04:51Z",
+      "closed_at": "2026-09-05T05:50:22Z",
+      "guest_count": 4,
+      "employee": {
+        "id": "emp_131",
+        "display_name": "Kelsey R."
+      },
+      "totals": {
+        "subtotal": 70400,
+        "discounts": 0,
+        "tax": 5808,
+        "service_charge": 14080,
+        "tip": 0,
+        "total": 90288
+      },
+      "items": [
+        {
+          "sku": "SKU-CASA",
+          "name": "Casamigos Blanco 1L",
+          "category": "Tequila",
+          "quantity": 1,
+          "unit_price": 52500,
+          "total": 52500
+        },
+        {
+          "sku": "SKU-MIXER",
+          "name": "Mixer package",
+          "category": "Mixers",
+          "quantity": 1,
+          "unit_price": 7500,
+          "total": 7500
+        },
+        {
+          "sku": "SKU-REDBULL",
+          "name": "Red Bull 4-pack",
+          "category": "Mixers",
+          "quantity": 1,
+          "unit_price": 3200,
+          "total": 3200
+        },
+        {
+          "sku": "SKU-SHOT",
+          "name": "Casamigos shot",
+          "category": "Shots",
+          "quantity": 4,
+          "unit_price": 1800,
+          "total": 7200
+        }
+      ],
+      "payments": [
+        {
+          "type": "CARD",
+          "amount": 90288,
+          "card_brand": "AMEX",
+          "last4": "2872"
+        }
+      ]
+    },
+    {
+      "check_id": "un_21ab59fd01",
+      "check_number": 1076,
+      "status": "closed",
+      "business_date": "2026-09-04",
+      "table": null,
+      "tab_name": "Bar - Jordan T",
+      "opened_at": "2026-09-05T04:05:41Z",
+      "closed_at": "2026-09-05T06:15:16Z",
+      "guest_count": 3,
+      "employee": {
+        "id": "emp_142",
+        "display_name": "Tessa L."
+      },
+      "totals": {
+        "subtotal": 25500,
+        "discounts": 0,
+        "tax": 2104,
+        "service_charge": 0,
+        "tip": 5100,
+        "total": 32704
+      },
+      "items": [
+        {
+          "sku": "SKU-ESPMART",
+          "name": "Espresso martini",
+          "category": "Cocktails",
+          "quantity": 6,
+          "unit_price": 1800,
+          "total": 10800
+        },
+        {
+          "sku": "SKU-SHOT",
+          "name": "Casamigos shot",
+          "category": "Shots",
+          "quantity": 6,
+          "unit_price": 1800,
+          "total": 10800
+        },
+        {
+          "sku": "SKU-VSODA",
+          "name": "Vodka soda",
+          "category": "Cocktails",
+          "quantity": 3,
+          "unit_price": 1300,
+          "total": 3900
+        }
+      ],
+      "payments": [
+        {
+          "type": "CARD",
+          "amount": 32704,
+          "card_brand": "MASTERCARD",
+          "last4": "3642"
+        }
+      ]
+    },
+    {
+      "check_id": "un_aded3f89cd",
+      "check_number": 1046,
+      "status": "closed",
+      "business_date": "2026-09-04",
+      "table": {
+        "id": "tbl_1152972d",
+        "name": "103"
+      },
+      "tab_name": null,
+      "opened_at": "2026-09-05T04:12:41Z",
+      "closed_at": "2026-09-05T06:40:20Z",
+      "guest_count": 6,
+      "employee": {
+        "id": "emp_104",
+        "display_name": "Dana W."
+      },
+      "totals": {
+        "subtotal": 388900,
+        "discounts": 0,
+        "tax": 32084,
+        "service_charge": 77780,
+        "tip": 0,
+        "total": 498764
+      },
+      "items": [
+        {
+          "sku": "SKU-DJ1942",
+          "name": "Don Julio 1942 750ml",
+          "category": "Tequila",
+          "quantity": 2,
+          "unit_price": 95000,
+          "total": 190000
+        },
+        {
+          "sku": "SKU-MOET",
+          "name": "Moet & Chandon Imperial 750ml",
+          "category": "Champagne",
+          "quantity": 2,
+          "unit_price": 32500,
+          "total": 65000
+        },
+        {
+          "sku": "SKU-PATRON",
+          "name": "Patron Silver 1L",
+          "category": "Tequila",
+          "quantity": 1,
+          "unit_price": 50000,
+          "total": 50000
+        },
+        {
+          "sku": "SKU-GG",
+          "name": "Grey Goose 1L",
+          "category": "Vodka",
+          "quantity": 1,
+          "unit_price": 55000,
+          "total": 55000
+        },
+        {
+          "sku": "SKU-MIXER",
+          "name": "Mixer package",
+          "category": "Mixers",
+          "quantity": 3,
+          "unit_price": 7500,
+          "total": 22500
+        },
+        {
+          "sku": "SKU-REDBULL",
+          "name": "Red Bull 4-pack",
+          "category": "Mixers",
+          "quantity": 2,
+          "unit_price": 3200,
+          "total": 6400
+        }
+      ],
+      "payments": [
+        {
+          "type": "DEPOSIT",
+          "amount": 50000,
+          "reference": "TableList tl_07267a07d8b0"
+        },
+        {
+          "type": "CARD",
+          "amount": 448764,
+          "card_brand": "AMEX",
+          "last4": "4614"
+        }
+      ]
+    },
+    {
+      "check_id": "un_583449edc4",
+      "check_number": 1052,
+      "status": "closed",
+      "business_date": "2026-09-04",
+      "table": {
+        "id": "tbl_0a6f8eb1",
+        "name": "202"
+      },
+      "tab_name": null,
+      "opened_at": "2026-09-05T04:20:33Z",
+      "closed_at": "2026-09-05T05:02:12Z",
+      "guest_count": 2,
+      "employee": {
+        "id": "emp_117",
+        "display_name": "Rafael M."
+      },
+      "totals": {
+        "subtotal": 63200,
+        "discounts": 0,
+        "tax": 5214,
+        "service_charge": 12640,
+        "tip": 0,
+        "total": 81054
+      },
+      "items": [
+        {
+          "sku": "SKU-CASA",
+          "name": "Casamigos Blanco 1L",
+          "category": "Tequila",
+          "quantity": 1,
+          "unit_price": 52500,
+          "total": 52500
+        },
+        {
+          "sku": "SKU-MIXER",
+          "name": "Mixer package",
+          "category": "Mixers",
+          "quantity": 1,
+          "unit_price": 7500,
+          "total": 7500
+        },
+        {
+          "sku": "SKU-REDBULL",
+          "name": "Red Bull 4-pack",
+          "category": "Mixers",
+          "quantity": 1,
+          "unit_price": 3200,
+          "total": 3200
+        }
+      ],
+      "payments": [
+        {
+          "type": "CARD",
+          "amount": 81054,
+          "card_brand": "AMEX",
+          "last4": "5810"
+        }
+      ]
+    }
+  ],
+  "next_cursor": "2"
+}

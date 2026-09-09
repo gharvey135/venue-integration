@@ -1,0 +1,91 @@
+{
+  "reservations": [
+    {
+      "id": "tl_f808bc57b46a",
+      "status": "confirmed",
+      "date": "2026-09-04",
+      "arrival_at": "2026-09-04T21:30:00-05:00",
+      "table": {
+        "id": "tbl_22f3c479",
+        "number": "402",
+        "section": "Bar Rail"
+      },
+      "party_size": 2,
+      "guest": {
+        "first_name": "Amara",
+        "last_name": "Osei",
+        "email": "amara.osei@example.com",
+        "phone": "+15125550131"
+      },
+      "deposit": null,
+      "minimum_spend": null,
+      "booked_by": {
+        "id": "host_02",
+        "name": "Miles Okonkwo"
+      },
+      "notes": null,
+      "created_at": "2026-08-25T02:30:00Z",
+      "updated_at": "2026-08-25T02:30:00Z"
+    },
+    {
+      "id": "tl_1dfd817b68e8",
+      "status": "confirmed",
+      "date": "2026-09-04",
+      "arrival_at": "2026-09-04T23:00:00-05:00",
+      "table": {
+        "id": "tbl_52e92384",
+        "number": "403",
+        "section": "Bar Rail"
+      },
+      "party_size": 4,
+      "guest": {
+        "first_name": "Declan",
+        "last_name": "Murphy",
+        "email": "declan.murphy@example.com",
+        "phone": "+15125550124"
+      },
+      "deposit": null,
+      "minimum_spend": null,
+      "booked_by": {
+        "id": "host_01",
+        "name": "Ava Sterling"
+      },
+      "notes": null,
+      "created_at": "2026-08-26T04:00:00Z",
+      "updated_at": "2026-08-26T04:00:00Z"
+    },
+    {
+      "id": "tl_ed88a6df0aa3",
+      "status": "confirmed",
+      "date": "2026-09-05",
+      "arrival_at": "2026-09-05T00:00:00-05:00",
+      "table": {
+        "id": "tbl_ced5d902",
+        "number": "401",
+        "section": "Bar Rail"
+      },
+      "party_size": 6,
+      "guest": {
+        "first_name": "Isabela",
+        "last_name": "Duarte",
+        "email": "isabela.duarte@example.com",
+        "phone": "+15125550198"
+      },
+      "deposit": null,
+      "minimum_spend": null,
+      "booked_by": {
+        "id": "host_03",
+        "name": "Chloe Fontaine"
+      },
+      "notes": null,
+      "created_at": "2026-08-29T05:00:00Z",
+      "updated_at": "2026-08-29T05:00:00Z"
+    }
+  ],
+  "pagination": {
+    "page": 2,
+    "per_page": 25,
+    "total": 28,
+    "total_pages": 2
+  }
+}
