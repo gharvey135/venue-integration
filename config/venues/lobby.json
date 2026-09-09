@@ -1,0 +1,39 @@
+{
+  "id": "lobby",
+  "name": "The Lobby Social Bar",
+  "timezone": "America/Chicago",
+  "posAdapter": "toast",
+  "unmappedSection": "Front Bar",
+  "sections": [
+    {
+      "name": "Parlor",
+      "hostStation": "Front door host",
+      "tables": [
+        { "number": "1", "seats": 6, "minimum": 1500 },
+        { "number": "2", "seats": 6, "minimum": 1500 },
+        { "number": "3", "seats": 8, "minimum": 2000 },
+        { "number": "4", "seats": 4, "minimum": 1000 }
+      ]
+    },
+    {
+      "name": "Mezzanine",
+      "hostStation": "Mezz host",
+      "tables": [
+        { "number": "11", "seats": 8, "minimum": 2500 },
+        { "number": "12", "seats": 6, "minimum": 2000 },
+        { "number": "13", "seats": 6, "minimum": 1500 },
+        { "number": "14", "seats": 4, "minimum": 1000 }
+      ]
+    },
+    {
+      "name": "Patio",
+      "hostStation": "Patio host",
+      "tables": [
+        { "number": "21", "seats": 6, "minimum": 800 },
+        { "number": "22", "seats": 6, "minimum": 800 },
+        { "number": "23", "seats": 4, "minimum": 500 },
+        { "number": "24", "seats": 4, "minimum": 500 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "luna",
+  "name": "Luna Rooftop",
+  "timezone": "America/Chicago",
+  "posAdapter": "union",
+  "unmappedSection": "Main Bar",
+  "sections": [
+    {
+      "name": "Skyline",
+      "hostStation": "Skyline host",
+      "tables": [
+        { "number": "101", "seats": 10, "minimum": 5000 },
+        { "number": "102", "seats": 8, "minimum": 4000 },
+        { "number": "103", "seats": 8, "minimum": 3500 },
+        { "number": "104", "seats": 8, "minimum": 3500 },
+        { "number": "105", "seats": 6, "minimum": 3000 }
+      ]
+    },
+    {
+      "name": "Terrace",
+      "hostStation": "Terrace host",
+      "tables": [
+        { "number": "201", "seats": 8, "minimum": 2500 },
+        { "number": "202", "seats": 6, "minimum": 2000 },
+        { "number": "203", "seats": 6, "minimum": 2000 },
+        { "number": "204", "seats": 6, "minimum": 1500 }
+      ]
+    },
+    {
+      "name": "Lounge",
+      "hostStation": "Lounge host",
+      "tables": [
+        { "number": "301", "seats": 8, "minimum": 1500 },
+        { "number": "302", "seats": 6, "minimum": 1200 },
+        { "number": "303", "seats": 6, "minimum": 1000 },
+        { "number": "304", "seats": 4, "minimum": 1000 }
+      ]
+    },
+    {
+      "name": "Bar Rail",
+      "hostStation": "Bar host",
+      "tables": [
+        { "number": "401", "seats": 6, "minimum": 500 },
+        { "number": "402", "seats": 4, "minimum": 500 },
+        { "number": "403", "seats": 4, "minimum": 500 }
+      ]
+    }
+  ]
+}
