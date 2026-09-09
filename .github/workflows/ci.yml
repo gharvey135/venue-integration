@@ -1,0 +1,37 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Test
+        run: npm test
+
+      - name: Demo pipeline on fixtures
+        # Full sync -> match -> report run against the recorded night. Fails the
+        # build if any stage exits non-zero or the headline numbers drift.
+        run: |
+          npm run demo | tee demo.out
+          grep -q "25 matched, 0 needs review, 0 unmatched, 3 no-show, 4 walk-in, 1 possible split" demo.out
+          grep -q "2 short (\$1,242.00 total shortfall)" demo.out
+
+      - name: Demo pipeline on the Toast venue
+        run: npx tsx src/cli.ts run --venue lobby --date 2026-09-04 --format json > /dev/null
