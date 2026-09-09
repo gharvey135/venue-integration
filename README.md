@@ -1,4 +1,4 @@
-# luna-integration
+# venue-integration
 
 Reservations-to-POS reconciliation for a nightclub group. Pulls TableList reservations and POS checks (Union at Luna Rooftop, Toast at The Lobby Social Bar), matches each reservation to its check with a deterministic scoring engine, and produces the four reports the owners actually read: table minimums, no-show and late-arrival rates, revenue by section and host station, and deposit reconciliation.
 
@@ -15,7 +15,7 @@ Every Saturday morning the two of us want to know whether last night's bottle-se
 `npm run demo` runs sync, match, and both reports for the recorded Friday night at Luna (business date 2026-09-04: 28 reservations, 40 checks). Pasted verbatim:
 
 ```
-> luna-integration@0.1.0 demo
+> venue-integration@0.1.0 demo
 > tsx src/cli.ts run --venue luna --date 2026-09-04 --format text
 
 sync reservations  tablelist(fixture) fetched 28, inserted 28, updated 0 (3 ms)
@@ -115,7 +115,7 @@ Both POS clients implement one `PosAdapter` interface (`listClosedChecks(busines
 ## Quickstart
 
 ```bash
-git clone https://github.com/gharvey135/luna-integration && cd luna-integration
+git clone https://github.com/gharvey135/venue-integration && cd venue-integration
 npm ci
 npm run demo                  # sync + match + both reports on the recorded night
 npm test                      # 117 offline tests

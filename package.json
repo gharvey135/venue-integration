@@ -1,5 +1,5 @@
 {
-  "name": "luna-integration",
+  "name": "venue-integration",
   "version": "0.1.0",
   "private": true,
   "description": "Reservations-to-POS reconciliation for a nightclub group: matches TableList reservations to Union and Toast checks and reports minimums, no-shows, revenue by section, and deposits",

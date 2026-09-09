@@ -17,7 +17,7 @@ import { listChecks, listMatches, listReservations, recordSyncRun, saveMatches }
 import { syncChecks } from "./sync/syncChecks.js";
 import { syncReservations } from "./sync/syncReservations.js";
 
-const USAGE = `luna-integration: reservations-to-POS reconciliation
+const USAGE = `venue-integration: reservations-to-POS reconciliation
 
 Usage:
   sync    --venue <id> [--date YYYY-MM-DD]                     pull reservations and checks into SQLite
