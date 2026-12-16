@@ -110,7 +110,7 @@ flowchart LR
     R --> O[text / json / csv]
 ```
 
-Both POS clients implement one `PosAdapter` interface (`listClosedChecks(businessDate) -> Check[]`); the venue file picks which one runs. Sources depend only on a `JsonTransport`, so pagination, auth and normalization code is exercised identically against recorded fixtures and live APIs. Details, the business-date rule, a worked matching example, and the failure-mode table are in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md); tables and keys in [docs/DATA-MODEL.md](docs/DATA-MODEL.md).
+Both POS clients implement one `PosAdapter` interface (`listClosedChecks(businessDate) -> Check[]`); the venue file picks which one runs. Sources depend only on a `JsonTransport`, so pagination, auth and normalization code is exercised identically against recorded fixtures and live APIs. Details, the business-date rule, a worked matching example, and the failure-mode table are in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md); tables and keys in [docs/DATA-MODEL.md](docs/DATA-MODEL.md). What was unclear about the vendors' systems, how the undocumented behavior was found, and what I'd change are in [docs/field-notes.md](docs/field-notes.md).
 
 ## Quickstart
 
@@ -191,7 +191,7 @@ src/
 fixtures/                recorded-style pages for luna (TableList + Union) and lobby (TableList + Toast)
 config/venues/           luna.json, lobby.json
 tests/                   117 vitest tests, all offline, SQLite in memory
-docs/                    ARCHITECTURE.md, DATA-MODEL.md
+docs/                    ARCHITECTURE.md, DATA-MODEL.md, field-notes.md
 ```
 
 ## Design decisions
