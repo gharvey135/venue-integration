@@ -42,14 +42,17 @@ This repo takes the same approach. Its fixture night is built around the hard ca
 
 **In my own code**
 
-1. **Port the Toast findings into this adapter.** This is the most urgent item, because the Toast adapter is the live one and Toast carries the bottle-service revenue. `toast/normalize.ts` was written before the verification pass, and it makes three choices that pass got wrong:
-   - It uses `check.amount` as net sales. That figure includes the card surcharge, so table minimums can read high.
-   - It adds up tips and tenders across every payment without filtering on payment status. A voided payment and its re-run therefore count twice.
-   - It adds every applied service charge whether or not it is a gratuity, so the surcharge is counted again in the total.
+1. **Port the Toast findings into this adapter. (Done.)** This was the most urgent item, because the Toast adapter is the live one and Toast carries the bottle-service revenue. `toast/normalize.ts` was written before the verification pass and made three choices that pass showed were wrong:
+   - It used `check.amount` as net sales. That figure includes the card surcharge, so table minimums could read high.
+   - It added up tips and tenders across every payment without filtering on payment status, so a voided payment and its re-run counted twice.
+   - It added every applied service charge whether or not it was a gratuity, so the surcharge was counted again in the total.
 
-   The current fixtures can't catch any of this, because the Toast fixture has no surcharge and no voided payments. The fix has two parts:
-   - Port `VALID_PAYMENT_STATUSES` and the gratuity split from `spend-demo:table_spend/table_spend.py`.
-   - Add a surcharge and a re-run card to the Toast fixture, and re-check recent Toast minimums against the corrected numbers.
+   The fixtures couldn't catch any of this, because the Toast fixture had no surcharge and no voided payments. The adapter now applies the same rules as `spend-demo:table_spend/table_spend.py`:
+   - Net sales is `check.amount` minus the non-gratuity charges.
+   - Only gratuity-flagged charges count as service charges.
+   - Payments count only with a status that took money, and a payment with no status is rejected instead of guessed at.
+
+   The recorded night now carries a card surcharge and a re-run card. A test checks that every check ties out (money taken plus tips equals the total), and all four new tests fail against the old adapter. Still to do on the business side: re-check recent Toast minimums against the corrected numbers.
 2. **Query reservations by window, not by label.** TableList is queried with `date=<business date>`, and the label is exactly the field that proved unreliable. The safer approach is to fetch the night before and the night after, then keep only the rows that land on the right night under the 6am rule. Toast's 4am rollover has the same seam.
 3. **Tighten deposit matching.** Right now a deposit counts as applied if any tender has the same amount, including an ordinary card payment (`engine.ts`, `nightly.ts`). It should require a deposit-type tender.
 4. **Normalize table labels.** Table matching uses exact string equality (`findTable`, `src/domain/venue.ts`). A POS label of "Table 11" against a venue-map entry of "11" would quietly stop scoring the table.

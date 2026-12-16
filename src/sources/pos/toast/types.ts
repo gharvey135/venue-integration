@@ -28,9 +28,14 @@ export interface ToastSelection {
 
 export type ToastPaymentType = "CREDIT" | "CASH" | "OTHER" | "HOUSE_ACCOUNT" | "GIFTCARD" | "REWARDCARD";
 
+/** VOIDED (reversed) and DENIED (failed auth) payments carry amounts but took no money. */
+export type ToastPaymentStatus = "AUTHORIZED" | "CAPTURED" | "PAID" | "CLOSED" | "VOIDED" | "DENIED" | "OPEN";
+
 export interface ToastPayment {
   guid: string;
   type: ToastPaymentType;
+  paymentStatus: ToastPaymentStatus;
+  /** Pre-tip amount authorized. Includes tax, service charges and the card surcharge. */
   amount: number;
   tipAmount: number;
   cardType?: string | null;
@@ -52,9 +57,14 @@ export interface ToastCheck {
   closedDate: string | null;
   voided: boolean;
   paymentStatus: "OPEN" | "PAID" | "CLOSED";
-  /** Pre-tax net sales after discounts. */
+  /**
+   * Pre-tax sales after discounts PLUS any non-gratuity service charge (the
+   * card surcharge). Verified against every check on a real night; the API
+   * docs do not say this.
+   */
   amount: number;
   taxAmount: number;
+  /** Excludes the card surcharge, unlike `amount`. Not used. */
   totalAmount: number;
   appliedServiceCharges: ToastServiceCharge[];
   selections: ToastSelection[];

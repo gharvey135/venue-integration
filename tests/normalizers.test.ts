@@ -171,8 +171,8 @@ function rawToast(overrides: Partial<ToastOrder> = {}): ToastOrder {
           { guid: "sel-2", displayName: "Comp shot", quantity: 1, preDiscountPrice: 12, price: 0, voided: true, salesCategory: null },
         ],
         payments: [
-          { guid: "p1", type: "OTHER", amount: 250, tipAmount: 0, otherPayment: { guid: "op", name: "TableList Deposit" } },
-          { guid: "p2", type: "CREDIT", amount: 2232.92, tipAmount: 0, cardType: "VISA", last4Digits: "1111" },
+          { guid: "p1", type: "OTHER", amount: 250, tipAmount: 0, paymentStatus: "CAPTURED", otherPayment: { guid: "op", name: "TableList Deposit" } },
+          { guid: "p2", type: "CREDIT", amount: 2232.92, tipAmount: 0, paymentStatus: "CAPTURED", cardType: "VISA", last4Digits: "1111" },
         ],
       },
       {
@@ -187,7 +187,7 @@ function rawToast(overrides: Partial<ToastOrder> = {}): ToastOrder {
         totalAmount: 568.15,
         appliedServiceCharges: [{ guid: "sc2", name: "20% Service Charge", chargeAmount: 88.6, gratuity: true }],
         selections: [{ guid: "sel-3", displayName: "Casamigos Blanco 750ml", quantity: 1, preDiscountPrice: 375, price: 375, voided: false }],
-        payments: [{ guid: "p3", type: "CREDIT", amount: 568.15, tipAmount: 0, cardType: "AMEX" }],
+        payments: [{ guid: "p3", type: "CREDIT", amount: 568.15, tipAmount: 0, paymentStatus: "CAPTURED", cardType: "AMEX" }],
       },
     ],
     ...overrides,
@@ -240,10 +240,60 @@ describe("Toast normalize", () => {
   it("gives bar orders a null table and keeps tips", () => {
     const order = rawToast({ table: null });
     const first = order.checks[0];
-    if (first) first.payments = [{ guid: "p", type: "CREDIT", amount: 100, tipAmount: 20 }];
+    if (first) first.payments = [{ guid: "p", type: "CREDIT", amount: 100, tipAmount: 20, paymentStatus: "CAPTURED" }];
     const [c] = normalizeToastOrder(order, lobby);
     expect(c?.tableNumber).toBeNull();
     expect(c?.tipCents).toBe(2000);
+  });
+
+  it("keeps the non-gratuity card surcharge out of net sales and counts it once in the total", () => {
+    // Verified on a real night: check.amount = item sales + card surcharge, and
+    // check.amount + tax + gratuity service charges = captured payment.amount.
+    const order = rawToast();
+    const first = order.checks[0];
+    if (first) {
+      first.amount = 1936.0 + 58.08;
+      first.appliedServiceCharges = [
+        { guid: "sc", name: "20% Service Charge", chargeAmount: 387.2, gratuity: true },
+        { guid: "cc", name: "Credit Card Surcharge", chargeAmount: 58.08, gratuity: false },
+      ];
+      first.payments = [
+        { guid: "p1", type: "OTHER", amount: 250, tipAmount: 0, paymentStatus: "CAPTURED", otherPayment: { guid: "op", name: "TableList Deposit" } },
+        { guid: "p2", type: "CREDIT", amount: 2291.0, tipAmount: 300, paymentStatus: "CAPTURED", cardType: "VISA", last4Digits: "1111" },
+      ];
+    }
+    const [c] = normalizeToastOrder(order, lobby);
+    expect(c?.subtotalCents).toBe(193600); // what counts toward the minimum
+    expect(c?.serviceChargeCents).toBe(38720); // gratuity only
+    expect(c?.taxCents).toBe(15972);
+    expect(c?.tipCents).toBe(30000);
+    // amount (incl. surcharge) + tax + gratuity + tip; surcharge counted exactly once
+    expect(c?.totalCents).toBe(199408 + 15972 + 38720 + 30000);
+    // ties out to the tenders actually taken
+    const tendered = (c?.tenders ?? []).reduce((sum, t) => sum + t.amountCents, 0);
+    expect(tendered + (c?.tipCents ?? 0)).toBe(c?.totalCents);
+  });
+
+  it("ignores voided and denied payments, so a re-run card is not counted twice", () => {
+    const order = rawToast();
+    const second = order.checks[1];
+    if (second) {
+      second.payments = [
+        { guid: "p3", type: "CREDIT", amount: 568.15, tipAmount: 100, paymentStatus: "VOIDED", cardType: "AMEX" },
+        { guid: "p4", type: "CREDIT", amount: 568.15, tipAmount: 0, paymentStatus: "DENIED", cardType: "AMEX" },
+        { guid: "p5", type: "CREDIT", amount: 568.15, tipAmount: 100, paymentStatus: "CAPTURED", cardType: "AMEX" },
+      ];
+    }
+    const [, b] = normalizeToastOrder(order, lobby);
+    expect(b?.tenders).toEqual([{ type: "card", amountCents: 56815, label: "AMEX" }]);
+    expect(b?.tipCents).toBe(10000);
+  });
+
+  it("refuses a payment with no status instead of guessing whether it was taken", () => {
+    const order = rawToast();
+    const first = order.checks[0];
+    if (first) first.payments = [{ guid: "p", type: "CREDIT", amount: 100, tipAmount: 0 } as never];
+    expect(() => normalizeToastOrder(order, lobby)).toThrow(NormalizeError);
   });
 
   it("repairs Toast's colon-less UTC offset", () => {

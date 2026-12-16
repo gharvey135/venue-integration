@@ -175,6 +175,21 @@ describe("lobby fixture night (Toast)", () => {
     const minimums = buildMinimumsReport({ venue, businessDate: DATE, reservations, checks, matches });
     expect(minimums.summary).toMatchObject({ tables: 4, met: 3, noShow: 1 });
   });
+
+  it("keeps the card surcharge out of net sales and ignores the voided re-run payment", async () => {
+    const { checks } = await loadFixtureNight("lobby");
+    const byId = new Map(checks.map((c) => [c.id, c]));
+    // Table 11: check.amount 2766.58 includes an 80.58 card surcharge; net sales is 2686.00.
+    expect(byId.get("c777744e-5174-5607-111c-267295626e57")?.subtotalCents).toBe(268600);
+    // Table 3: the card was run twice; only the CAPTURED payment counts.
+    const rerun = byId.get("04f6b6b4-a155-5b37-7ddc-c8a73b28d566");
+    expect(rerun?.tenders.filter((t) => t.type === "card")).toHaveLength(1);
+    // Every check ties out: money taken + tips == total, so nothing is counted twice.
+    for (const c of checks) {
+      const tendered = c.tenders.reduce((sum, t) => sum + t.amountCents, 0);
+      expect(tendered + c.tipCents, c.id).toBe(c.totalCents);
+    }
+  });
 });
 
 describe("report edge cases", () => {

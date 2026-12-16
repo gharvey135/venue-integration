@@ -1,497 +1,519 @@
 [
-  {
-    "guid": "8db6b1f9-9af0-ca59-6717-a9bcd03d6bf2",
-    "businessDate": 20260904,
-    "openedDate": "2026-09-05T03:06:00.000+0000",
-    "closedDate": "2026-09-05T05:30:00.000+0000",
-    "voided": false,
-    "numberOfGuests": 6,
-    "table": {
-      "guid": "tbl_5318aba1",
-      "name": "11"
-    },
-    "server": {
-      "guid": "38238d77-1139-c0a7-91f3-9801d49b725f",
-      "firstName": "Marisol",
-      "lastName": "V."
-    },
-    "checks": [
-      {
-        "guid": "c777744e-5174-5607-111c-267295626e57",
-        "displayNumber": "1",
-        "openedDate": "2026-09-05T03:06:28.000+0000",
-        "closedDate": "2026-09-05T05:30:27.000+0000",
+    {
+        "guid": "8db6b1f9-9af0-ca59-6717-a9bcd03d6bf2",
+        "businessDate": 20260904,
+        "openedDate": "2026-09-05T03:06:00.000+0000",
+        "closedDate": "2026-09-05T05:30:00.000+0000",
         "voided": false,
-        "paymentStatus": "CLOSED",
-        "amount": 2686,
-        "taxAmount": 221.59,
-        "totalAmount": 3444.79,
-        "appliedServiceCharges": [
-          {
-            "guid": "e3fd5db6-ea69-b110-8cd3-1e10a14a23c4",
-            "name": "20% Service Charge",
-            "chargeAmount": 537.2,
-            "gratuity": true
-          }
-        ],
-        "selections": [
-          {
-            "guid": "b7d53785-f25e-5b1d-e4fe-1ab3c889ced7",
-            "displayName": "Grey Goose 1L",
-            "quantity": 2,
-            "preDiscountPrice": 960,
-            "price": 960,
-            "voided": false,
-            "salesCategory": {
-              "guid": "b108c7a3-3857-9e82-8e30-f4217b870989",
-              "name": "Vodka"
+        "numberOfGuests": 6,
+        "table": {
+            "guid": "tbl_5318aba1",
+            "name": "11"
+        },
+        "server": {
+            "guid": "38238d77-1139-c0a7-91f3-9801d49b725f",
+            "firstName": "Marisol",
+            "lastName": "V."
+        },
+        "checks": [
+            {
+                "guid": "c777744e-5174-5607-111c-267295626e57",
+                "displayNumber": "1",
+                "openedDate": "2026-09-05T03:06:28.000+0000",
+                "closedDate": "2026-09-05T05:30:27.000+0000",
+                "voided": false,
+                "paymentStatus": "CLOSED",
+                "amount": 2766.58,
+                "taxAmount": 221.59,
+                "totalAmount": 3444.79,
+                "appliedServiceCharges": [
+                    {
+                        "guid": "e3fd5db6-ea69-b110-8cd3-1e10a14a23c4",
+                        "name": "20% Service Charge",
+                        "chargeAmount": 537.2,
+                        "gratuity": true
+                    },
+                    {
+                        "guid": "5c0e2f1a-0000-4000-8000-00000000cc01",
+                        "name": "Credit Card Surcharge",
+                        "chargeAmount": 80.58,
+                        "gratuity": false
+                    }
+                ],
+                "selections": [
+                    {
+                        "guid": "b7d53785-f25e-5b1d-e4fe-1ab3c889ced7",
+                        "displayName": "Grey Goose 1L",
+                        "quantity": 2,
+                        "preDiscountPrice": 960,
+                        "price": 960,
+                        "voided": false,
+                        "salesCategory": {
+                            "guid": "b108c7a3-3857-9e82-8e30-f4217b870989",
+                            "name": "Vodka"
+                        }
+                    },
+                    {
+                        "guid": "a0573951-ba9c-4a36-43e7-2161e115e922",
+                        "displayName": "Veuve Clicquot 750ml",
+                        "quantity": 2,
+                        "preDiscountPrice": 790,
+                        "price": 790,
+                        "voided": false,
+                        "salesCategory": {
+                            "guid": "9d694c0f-9c8c-0570-7e55-5155f0b31d2e",
+                            "name": "Champagne"
+                        }
+                    },
+                    {
+                        "guid": "97b4635d-8444-5873-1231-99c385e105ad",
+                        "displayName": "Dom Perignon 750ml",
+                        "quantity": 1,
+                        "preDiscountPrice": 750,
+                        "price": 750,
+                        "voided": false,
+                        "salesCategory": {
+                            "guid": "8db866bb-effd-60df-a277-7681401f0392",
+                            "name": "Champagne"
+                        }
+                    },
+                    {
+                        "guid": "c576a1a9-515f-d0b1-025a-e8eb62ed82f2",
+                        "displayName": "Mixer package",
+                        "quantity": 2,
+                        "preDiscountPrice": 130,
+                        "price": 130,
+                        "voided": false,
+                        "salesCategory": {
+                            "guid": "9119a3a7-cd3f-1595-19bc-3619b5cbfaff",
+                            "name": "Mixers"
+                        }
+                    },
+                    {
+                        "guid": "3d062035-ebc0-9286-fdbc-d88e6439c129",
+                        "displayName": "Red Bull 4-pack",
+                        "quantity": 2,
+                        "preDiscountPrice": 56,
+                        "price": 56,
+                        "voided": false,
+                        "salesCategory": {
+                            "guid": "74ccced3-f7d8-3000-0440-ce55ddb79401",
+                            "name": "Mixers"
+                        }
+                    }
+                ],
+                "payments": [
+                    {
+                        "guid": "0df87492-52c1-6829-b398-00e517e6e50c",
+                        "type": "OTHER",
+                        "amount": 250,
+                        "tipAmount": 0,
+                        "otherPayment": {
+                            "guid": "4ab54b01-969f-3f2b-7488-0ecfb5c57fa4",
+                            "name": "TableList Deposit"
+                        },
+                        "paymentStatus": "CAPTURED"
+                    },
+                    {
+                        "guid": "17739808-54a8-4702-ce4c-6569a7bcdcfd",
+                        "type": "CREDIT",
+                        "amount": 3275.37,
+                        "tipAmount": 0,
+                        "cardType": "VISA",
+                        "last4Digits": "6695",
+                        "paymentStatus": "CAPTURED"
+                    }
+                ]
+            },
+            {
+                "guid": "59398541-b2cb-d764-6e05-608474053ddf",
+                "displayNumber": "2",
+                "openedDate": "2026-09-05T04:10:03.000+0000",
+                "closedDate": "2026-09-05T05:28:38.000+0000",
+                "voided": false,
+                "paymentStatus": "CLOSED",
+                "amount": 443,
+                "taxAmount": 36.55,
+                "totalAmount": 568.15,
+                "appliedServiceCharges": [
+                    {
+                        "guid": "de0c8d09-4924-0940-eb2e-bd99544d3053",
+                        "name": "20% Service Charge",
+                        "chargeAmount": 88.6,
+                        "gratuity": true
+                    }
+                ],
+                "selections": [
+                    {
+                        "guid": "08713b0c-8be1-89e8-326e-f40f9900c92f",
+                        "displayName": "Casamigos Blanco 750ml",
+                        "quantity": 1,
+                        "preDiscountPrice": 375,
+                        "price": 375,
+                        "voided": false,
+                        "salesCategory": {
+                            "guid": "78982a32-1bdb-4bdd-2a45-fade57861cae",
+                            "name": "Tequila"
+                        }
+                    },
+                    {
+                        "guid": "fadc18a8-13d7-7838-4cc5-eb4ae25c2069",
+                        "displayName": "Espresso martini",
+                        "quantity": 4,
+                        "preDiscountPrice": 68,
+                        "price": 68,
+                        "voided": false,
+                        "salesCategory": {
+                            "guid": "4d38a7ee-2176-bc20-8f34-451633029214",
+                            "name": "Cocktails"
+                        }
+                    }
+                ],
+                "payments": [
+                    {
+                        "guid": "cf48bb13-0285-e2b6-a3db-caf46df7abc7",
+                        "type": "CREDIT",
+                        "amount": 568.15,
+                        "tipAmount": 0,
+                        "cardType": "VISA",
+                        "last4Digits": "9012",
+                        "paymentStatus": "CAPTURED"
+                    }
+                ]
             }
-          },
-          {
-            "guid": "a0573951-ba9c-4a36-43e7-2161e115e922",
-            "displayName": "Veuve Clicquot 750ml",
-            "quantity": 2,
-            "preDiscountPrice": 790,
-            "price": 790,
-            "voided": false,
-            "salesCategory": {
-              "guid": "9d694c0f-9c8c-0570-7e55-5155f0b31d2e",
-              "name": "Champagne"
-            }
-          },
-          {
-            "guid": "97b4635d-8444-5873-1231-99c385e105ad",
-            "displayName": "Dom Perignon 750ml",
-            "quantity": 1,
-            "preDiscountPrice": 750,
-            "price": 750,
-            "voided": false,
-            "salesCategory": {
-              "guid": "8db866bb-effd-60df-a277-7681401f0392",
-              "name": "Champagne"
-            }
-          },
-          {
-            "guid": "c576a1a9-515f-d0b1-025a-e8eb62ed82f2",
-            "displayName": "Mixer package",
-            "quantity": 2,
-            "preDiscountPrice": 130,
-            "price": 130,
-            "voided": false,
-            "salesCategory": {
-              "guid": "9119a3a7-cd3f-1595-19bc-3619b5cbfaff",
-              "name": "Mixers"
-            }
-          },
-          {
-            "guid": "3d062035-ebc0-9286-fdbc-d88e6439c129",
-            "displayName": "Red Bull 4-pack",
-            "quantity": 2,
-            "preDiscountPrice": 56,
-            "price": 56,
-            "voided": false,
-            "salesCategory": {
-              "guid": "74ccced3-f7d8-3000-0440-ce55ddb79401",
-              "name": "Mixers"
-            }
-          }
-        ],
-        "payments": [
-          {
-            "guid": "0df87492-52c1-6829-b398-00e517e6e50c",
-            "type": "OTHER",
-            "amount": 250,
-            "tipAmount": 0,
-            "otherPayment": {
-              "guid": "4ab54b01-969f-3f2b-7488-0ecfb5c57fa4",
-              "name": "TableList Deposit"
-            }
-          },
-          {
-            "guid": "17739808-54a8-4702-ce4c-6569a7bcdcfd",
-            "type": "CREDIT",
-            "amount": 3194.79,
-            "tipAmount": 0,
-            "cardType": "VISA",
-            "last4Digits": "6695"
-          }
         ]
-      },
-      {
-        "guid": "59398541-b2cb-d764-6e05-608474053ddf",
-        "displayNumber": "2",
-        "openedDate": "2026-09-05T04:10:03.000+0000",
-        "closedDate": "2026-09-05T05:28:38.000+0000",
+    },
+    {
+        "guid": "e7ac7c07-d64b-f748-8d08-65e4e42be42a",
+        "businessDate": 20260904,
+        "openedDate": "2026-09-05T02:34:00.000+0000",
+        "closedDate": "2026-09-05T04:20:00.000+0000",
         "voided": false,
-        "paymentStatus": "CLOSED",
-        "amount": 443,
-        "taxAmount": 36.55,
-        "totalAmount": 568.15,
-        "appliedServiceCharges": [
-          {
-            "guid": "de0c8d09-4924-0940-eb2e-bd99544d3053",
-            "name": "20% Service Charge",
-            "chargeAmount": 88.6,
-            "gratuity": true
-          }
-        ],
-        "selections": [
-          {
-            "guid": "08713b0c-8be1-89e8-326e-f40f9900c92f",
-            "displayName": "Casamigos Blanco 750ml",
-            "quantity": 1,
-            "preDiscountPrice": 375,
-            "price": 375,
-            "voided": false,
-            "salesCategory": {
-              "guid": "78982a32-1bdb-4bdd-2a45-fade57861cae",
-              "name": "Tequila"
+        "numberOfGuests": 4,
+        "table": {
+            "guid": "tbl_be5efd57",
+            "name": "3"
+        },
+        "server": {
+            "guid": "93d23d95-8632-46d4-7c0f-730ca7997ccb",
+            "firstName": "Theo",
+            "lastName": "B."
+        },
+        "checks": [
+            {
+                "guid": "04f6b6b4-a155-5b37-7ddc-c8a73b28d566",
+                "displayNumber": "1",
+                "openedDate": "2026-09-05T02:34:58.000+0000",
+                "closedDate": "2026-09-05T04:20:45.000+0000",
+                "voided": false,
+                "paymentStatus": "CLOSED",
+                "amount": 2202,
+                "taxAmount": 181.67,
+                "totalAmount": 2824.07,
+                "appliedServiceCharges": [
+                    {
+                        "guid": "95faecdc-f608-0b35-d8d5-b9cfffd0873b",
+                        "name": "20% Service Charge",
+                        "chargeAmount": 440.4,
+                        "gratuity": true
+                    }
+                ],
+                "selections": [
+                    {
+                        "guid": "2f5dc933-a857-d8b0-49ca-03c04e17ac8f",
+                        "displayName": "Belvedere 1L",
+                        "quantity": 2,
+                        "preDiscountPrice": 900,
+                        "price": 900,
+                        "voided": false,
+                        "salesCategory": {
+                            "guid": "035bfa61-8156-093b-12c6-51d8ab256f3d",
+                            "name": "Vodka"
+                        }
+                    },
+                    {
+                        "guid": "eff2709f-0425-ba9d-c0a5-2911964300bd",
+                        "displayName": "Don Julio 1942 750ml",
+                        "quantity": 1,
+                        "preDiscountPrice": 850,
+                        "price": 850,
+                        "voided": false,
+                        "salesCategory": {
+                            "guid": "99946f6d-0f03-2d30-4aa1-181ccaf1c04a",
+                            "name": "Tequila"
+                        }
+                    },
+                    {
+                        "guid": "96f8be4b-9835-b350-f065-3605c8afe1c6",
+                        "displayName": "Whispering Angel Magnum",
+                        "quantity": 1,
+                        "preDiscountPrice": 210,
+                        "price": 210,
+                        "voided": false,
+                        "salesCategory": {
+                            "guid": "a48888b9-57e8-7e0c-5e5c-301eb2fd6403",
+                            "name": "Wine"
+                        }
+                    },
+                    {
+                        "guid": "f63f3e37-03ce-1e73-f3b9-8cee315b1e14",
+                        "displayName": "Mixer package",
+                        "quantity": 2,
+                        "preDiscountPrice": 130,
+                        "price": 130,
+                        "voided": false,
+                        "salesCategory": {
+                            "guid": "e3337245-6e50-f36f-d1e2-36d64f492709",
+                            "name": "Mixers"
+                        }
+                    },
+                    {
+                        "guid": "6640bc63-9e72-2668-4211-856c5c4732a2",
+                        "displayName": "Sparkling water",
+                        "quantity": 2,
+                        "preDiscountPrice": 16,
+                        "price": 16,
+                        "voided": false,
+                        "salesCategory": {
+                            "guid": "dd8a9811-8eb8-212c-2941-aeb9cbd50ae2",
+                            "name": "N/A Beverage"
+                        }
+                    },
+                    {
+                        "guid": "1ed044cf-80a3-1dcf-03bc-d9de1573e17c",
+                        "displayName": "Spicy margarita",
+                        "quantity": 6,
+                        "preDiscountPrice": 96,
+                        "price": 96,
+                        "voided": false,
+                        "salesCategory": {
+                            "guid": "f0c9a61d-07b0-a579-08ec-8ac994a11d9c",
+                            "name": "Cocktails"
+                        }
+                    }
+                ],
+                "payments": [
+                    {
+                        "guid": "5c0e2f1a-0000-4000-8000-00000000cc02",
+                        "type": "CREDIT",
+                        "amount": 2824.07,
+                        "tipAmount": 0,
+                        "cardType": "VISA",
+                        "last4Digits": "5475",
+                        "paymentStatus": "VOIDED"
+                    },
+                    {
+                        "guid": "e9d7c29e-155c-f540-db09-597920b23bfe",
+                        "type": "CREDIT",
+                        "amount": 2824.07,
+                        "tipAmount": 0,
+                        "cardType": "VISA",
+                        "last4Digits": "5475",
+                        "paymentStatus": "CAPTURED"
+                    }
+                ]
             }
-          },
-          {
-            "guid": "fadc18a8-13d7-7838-4cc5-eb4ae25c2069",
-            "displayName": "Espresso martini",
-            "quantity": 4,
-            "preDiscountPrice": 68,
-            "price": 68,
-            "voided": false,
-            "salesCategory": {
-              "guid": "4d38a7ee-2176-bc20-8f34-451633029214",
-              "name": "Cocktails"
-            }
-          }
-        ],
-        "payments": [
-          {
-            "guid": "cf48bb13-0285-e2b6-a3db-caf46df7abc7",
-            "type": "CREDIT",
-            "amount": 568.15,
-            "tipAmount": 0,
-            "cardType": "VISA",
-            "last4Digits": "9012"
-          }
         ]
-      }
-    ]
-  },
-  {
-    "guid": "e7ac7c07-d64b-f748-8d08-65e4e42be42a",
-    "businessDate": 20260904,
-    "openedDate": "2026-09-05T02:34:00.000+0000",
-    "closedDate": "2026-09-05T04:20:00.000+0000",
-    "voided": false,
-    "numberOfGuests": 4,
-    "table": {
-      "guid": "tbl_be5efd57",
-      "name": "3"
     },
-    "server": {
-      "guid": "93d23d95-8632-46d4-7c0f-730ca7997ccb",
-      "firstName": "Theo",
-      "lastName": "B."
-    },
-    "checks": [
-      {
-        "guid": "04f6b6b4-a155-5b37-7ddc-c8a73b28d566",
-        "displayNumber": "1",
-        "openedDate": "2026-09-05T02:34:58.000+0000",
-        "closedDate": "2026-09-05T04:20:45.000+0000",
+    {
+        "guid": "570ec982-3a2a-d2ed-6559-229fc3d6c679",
+        "businessDate": 20260904,
+        "openedDate": "2026-09-05T05:04:00.000+0000",
+        "closedDate": "2026-09-05T06:40:00.000+0000",
         "voided": false,
-        "paymentStatus": "CLOSED",
-        "amount": 2202,
-        "taxAmount": 181.67,
-        "totalAmount": 2824.07,
-        "appliedServiceCharges": [
-          {
-            "guid": "95faecdc-f608-0b35-d8d5-b9cfffd0873b",
-            "name": "20% Service Charge",
-            "chargeAmount": 440.4,
-            "gratuity": true
-          }
-        ],
-        "selections": [
-          {
-            "guid": "2f5dc933-a857-d8b0-49ca-03c04e17ac8f",
-            "displayName": "Belvedere 1L",
-            "quantity": 2,
-            "preDiscountPrice": 900,
-            "price": 900,
-            "voided": false,
-            "salesCategory": {
-              "guid": "035bfa61-8156-093b-12c6-51d8ab256f3d",
-              "name": "Vodka"
+        "numberOfGuests": 5,
+        "table": {
+            "guid": "tbl_0bcad08c",
+            "name": "12"
+        },
+        "server": {
+            "guid": "9df95978-5876-8753-0ca4-a6a8482ccc08",
+            "firstName": "Marisol",
+            "lastName": "V."
+        },
+        "checks": [
+            {
+                "guid": "5fdcf0eb-a997-c727-96d1-7694d54f63b2",
+                "displayNumber": "1",
+                "openedDate": "2026-09-05T05:04:53.000+0000",
+                "closedDate": "2026-09-05T06:40:40.000+0000",
+                "voided": false,
+                "paymentStatus": "CLOSED",
+                "amount": 2001,
+                "taxAmount": 165.08,
+                "totalAmount": 2566.28,
+                "appliedServiceCharges": [
+                    {
+                        "guid": "bb176df3-cf29-1773-1806-4a4fded79845",
+                        "name": "20% Service Charge",
+                        "chargeAmount": 400.2,
+                        "gratuity": true
+                    }
+                ],
+                "selections": [
+                    {
+                        "guid": "83f79e3e-0d1c-9235-cec8-d351e652175e",
+                        "displayName": "Don Julio 1942 750ml",
+                        "quantity": 1,
+                        "preDiscountPrice": 850,
+                        "price": 850,
+                        "voided": false,
+                        "salesCategory": {
+                            "guid": "f716ad54-bed9-01f2-5db9-f5ec4bc84628",
+                            "name": "Tequila"
+                        }
+                    },
+                    {
+                        "guid": "174a103a-8352-07b9-8b14-65fada0ea86b",
+                        "displayName": "Moet & Chandon Imperial 750ml",
+                        "quantity": 2,
+                        "preDiscountPrice": 590,
+                        "price": 590,
+                        "voided": false,
+                        "salesCategory": {
+                            "guid": "b5572470-b950-576f-b8e1-2c2606a44706",
+                            "name": "Champagne"
+                        }
+                    },
+                    {
+                        "guid": "46ad7b76-00f5-e405-9a3e-be69bb0a4c4d",
+                        "displayName": "Casamigos Blanco 750ml",
+                        "quantity": 1,
+                        "preDiscountPrice": 375,
+                        "price": 375,
+                        "voided": false,
+                        "salesCategory": {
+                            "guid": "ca843acc-f27f-ae5c-133b-a758b4c0bab4",
+                            "name": "Tequila"
+                        }
+                    },
+                    {
+                        "guid": "6bd47bf2-7a3d-ae10-a752-918ce54627c6",
+                        "displayName": "Mixer package",
+                        "quantity": 2,
+                        "preDiscountPrice": 130,
+                        "price": 130,
+                        "voided": false,
+                        "salesCategory": {
+                            "guid": "7108ac68-44b9-12bf-343d-a99cd21cd9d8",
+                            "name": "Mixers"
+                        }
+                    },
+                    {
+                        "guid": "1578edae-b844-899f-c316-682df4c2bd3b",
+                        "displayName": "Red Bull 4-pack",
+                        "quantity": 2,
+                        "preDiscountPrice": 56,
+                        "price": 56,
+                        "voided": false,
+                        "salesCategory": {
+                            "guid": "8a0c7544-a96d-a68e-9405-eafc1ab839d9",
+                            "name": "Mixers"
+                        }
+                    }
+                ],
+                "payments": [
+                    {
+                        "guid": "4ed5d53f-4368-79e4-ee8d-4749f4e33ced",
+                        "type": "OTHER",
+                        "amount": 250,
+                        "tipAmount": 0,
+                        "otherPayment": {
+                            "guid": "6197ecaa-d60b-58d8-40f2-deedc57e9480",
+                            "name": "TableList Deposit"
+                        },
+                        "paymentStatus": "CAPTURED"
+                    },
+                    {
+                        "guid": "e1cc670d-3524-8220-7f80-2ae16c91d54c",
+                        "type": "CREDIT",
+                        "amount": 2316.28,
+                        "tipAmount": 0,
+                        "cardType": "VISA",
+                        "last4Digits": "8984",
+                        "paymentStatus": "CAPTURED"
+                    }
+                ]
             }
-          },
-          {
-            "guid": "eff2709f-0425-ba9d-c0a5-2911964300bd",
-            "displayName": "Don Julio 1942 750ml",
-            "quantity": 1,
-            "preDiscountPrice": 850,
-            "price": 850,
-            "voided": false,
-            "salesCategory": {
-              "guid": "99946f6d-0f03-2d30-4aa1-181ccaf1c04a",
-              "name": "Tequila"
-            }
-          },
-          {
-            "guid": "96f8be4b-9835-b350-f065-3605c8afe1c6",
-            "displayName": "Whispering Angel Magnum",
-            "quantity": 1,
-            "preDiscountPrice": 210,
-            "price": 210,
-            "voided": false,
-            "salesCategory": {
-              "guid": "a48888b9-57e8-7e0c-5e5c-301eb2fd6403",
-              "name": "Wine"
-            }
-          },
-          {
-            "guid": "f63f3e37-03ce-1e73-f3b9-8cee315b1e14",
-            "displayName": "Mixer package",
-            "quantity": 2,
-            "preDiscountPrice": 130,
-            "price": 130,
-            "voided": false,
-            "salesCategory": {
-              "guid": "e3337245-6e50-f36f-d1e2-36d64f492709",
-              "name": "Mixers"
-            }
-          },
-          {
-            "guid": "6640bc63-9e72-2668-4211-856c5c4732a2",
-            "displayName": "Sparkling water",
-            "quantity": 2,
-            "preDiscountPrice": 16,
-            "price": 16,
-            "voided": false,
-            "salesCategory": {
-              "guid": "dd8a9811-8eb8-212c-2941-aeb9cbd50ae2",
-              "name": "N/A Beverage"
-            }
-          },
-          {
-            "guid": "1ed044cf-80a3-1dcf-03bc-d9de1573e17c",
-            "displayName": "Spicy margarita",
-            "quantity": 6,
-            "preDiscountPrice": 96,
-            "price": 96,
-            "voided": false,
-            "salesCategory": {
-              "guid": "f0c9a61d-07b0-a579-08ec-8ac994a11d9c",
-              "name": "Cocktails"
-            }
-          }
-        ],
-        "payments": [
-          {
-            "guid": "e9d7c29e-155c-f540-db09-597920b23bfe",
-            "type": "CREDIT",
-            "amount": 2824.07,
-            "tipAmount": 0,
-            "cardType": "VISA",
-            "last4Digits": "5475"
-          }
         ]
-      }
-    ]
-  },
-  {
-    "guid": "570ec982-3a2a-d2ed-6559-229fc3d6c679",
-    "businessDate": 20260904,
-    "openedDate": "2026-09-05T05:04:00.000+0000",
-    "closedDate": "2026-09-05T06:40:00.000+0000",
-    "voided": false,
-    "numberOfGuests": 5,
-    "table": {
-      "guid": "tbl_0bcad08c",
-      "name": "12"
     },
-    "server": {
-      "guid": "9df95978-5876-8753-0ca4-a6a8482ccc08",
-      "firstName": "Marisol",
-      "lastName": "V."
-    },
-    "checks": [
-      {
-        "guid": "5fdcf0eb-a997-c727-96d1-7694d54f63b2",
-        "displayNumber": "1",
-        "openedDate": "2026-09-05T05:04:53.000+0000",
-        "closedDate": "2026-09-05T06:40:40.000+0000",
+    {
+        "guid": "1a278921-b54d-b6e9-3f94-21b3c5e5e6c6",
+        "businessDate": 20260904,
+        "openedDate": "2026-09-05T03:40:00.000+0000",
+        "closedDate": "2026-09-05T05:15:00.000+0000",
         "voided": false,
-        "paymentStatus": "CLOSED",
-        "amount": 2001,
-        "taxAmount": 165.08,
-        "totalAmount": 2566.28,
-        "appliedServiceCharges": [
-          {
-            "guid": "bb176df3-cf29-1773-1806-4a4fded79845",
-            "name": "20% Service Charge",
-            "chargeAmount": 400.2,
-            "gratuity": true
-          }
-        ],
-        "selections": [
-          {
-            "guid": "83f79e3e-0d1c-9235-cec8-d351e652175e",
-            "displayName": "Don Julio 1942 750ml",
-            "quantity": 1,
-            "preDiscountPrice": 850,
-            "price": 850,
-            "voided": false,
-            "salesCategory": {
-              "guid": "f716ad54-bed9-01f2-5db9-f5ec4bc84628",
-              "name": "Tequila"
+        "numberOfGuests": 2,
+        "table": null,
+        "server": {
+            "guid": "ff34195f-6e77-8f9b-9134-8f476b036afd",
+            "firstName": "Priyanka",
+            "lastName": "R."
+        },
+        "checks": [
+            {
+                "guid": "b6a42426-70e1-28f9-d195-a68616ba5676",
+                "displayNumber": "1",
+                "openedDate": "2026-09-05T03:40:44.000+0000",
+                "closedDate": "2026-09-05T05:15:47.000+0000",
+                "voided": false,
+                "paymentStatus": "CLOSED",
+                "amount": 80,
+                "taxAmount": 6.6,
+                "totalAmount": 86.6,
+                "appliedServiceCharges": [],
+                "selections": [
+                    {
+                        "guid": "3592e22d-9167-f367-fef5-098709b1786f",
+                        "displayName": "Old fashioned",
+                        "quantity": 4,
+                        "preDiscountPrice": 64,
+                        "price": 64,
+                        "voided": false,
+                        "salesCategory": {
+                            "guid": "1ea92b0b-663f-b7dd-1114-69d4a16f1864",
+                            "name": "Cocktails"
+                        }
+                    },
+                    {
+                        "guid": "d7fa9f79-a284-ae8a-8167-c704d5bd244c",
+                        "displayName": "Draft lager",
+                        "quantity": 2,
+                        "preDiscountPrice": 16,
+                        "price": 16,
+                        "voided": false,
+                        "salesCategory": {
+                            "guid": "22a92ef7-fddb-6ce8-d789-d7ecce1bae37",
+                            "name": "Beer"
+                        }
+                    }
+                ],
+                "payments": [
+                    {
+                        "guid": "f960faa0-03d7-f567-98a9-82ada7d473d2",
+                        "type": "CREDIT",
+                        "amount": 86.6,
+                        "tipAmount": 16,
+                        "cardType": "VISA",
+                        "last4Digits": "9805",
+                        "paymentStatus": "CAPTURED"
+                    }
+                ]
             }
-          },
-          {
-            "guid": "174a103a-8352-07b9-8b14-65fada0ea86b",
-            "displayName": "Moet & Chandon Imperial 750ml",
-            "quantity": 2,
-            "preDiscountPrice": 590,
-            "price": 590,
-            "voided": false,
-            "salesCategory": {
-              "guid": "b5572470-b950-576f-b8e1-2c2606a44706",
-              "name": "Champagne"
-            }
-          },
-          {
-            "guid": "46ad7b76-00f5-e405-9a3e-be69bb0a4c4d",
-            "displayName": "Casamigos Blanco 750ml",
-            "quantity": 1,
-            "preDiscountPrice": 375,
-            "price": 375,
-            "voided": false,
-            "salesCategory": {
-              "guid": "ca843acc-f27f-ae5c-133b-a758b4c0bab4",
-              "name": "Tequila"
-            }
-          },
-          {
-            "guid": "6bd47bf2-7a3d-ae10-a752-918ce54627c6",
-            "displayName": "Mixer package",
-            "quantity": 2,
-            "preDiscountPrice": 130,
-            "price": 130,
-            "voided": false,
-            "salesCategory": {
-              "guid": "7108ac68-44b9-12bf-343d-a99cd21cd9d8",
-              "name": "Mixers"
-            }
-          },
-          {
-            "guid": "1578edae-b844-899f-c316-682df4c2bd3b",
-            "displayName": "Red Bull 4-pack",
-            "quantity": 2,
-            "preDiscountPrice": 56,
-            "price": 56,
-            "voided": false,
-            "salesCategory": {
-              "guid": "8a0c7544-a96d-a68e-9405-eafc1ab839d9",
-              "name": "Mixers"
-            }
-          }
-        ],
-        "payments": [
-          {
-            "guid": "4ed5d53f-4368-79e4-ee8d-4749f4e33ced",
-            "type": "OTHER",
-            "amount": 250,
-            "tipAmount": 0,
-            "otherPayment": {
-              "guid": "6197ecaa-d60b-58d8-40f2-deedc57e9480",
-              "name": "TableList Deposit"
-            }
-          },
-          {
-            "guid": "e1cc670d-3524-8220-7f80-2ae16c91d54c",
-            "type": "CREDIT",
-            "amount": 2316.28,
-            "tipAmount": 0,
-            "cardType": "VISA",
-            "last4Digits": "8984"
-          }
         ]
-      }
-    ]
-  },
-  {
-    "guid": "1a278921-b54d-b6e9-3f94-21b3c5e5e6c6",
-    "businessDate": 20260904,
-    "openedDate": "2026-09-05T03:40:00.000+0000",
-    "closedDate": "2026-09-05T05:15:00.000+0000",
-    "voided": false,
-    "numberOfGuests": 2,
-    "table": null,
-    "server": {
-      "guid": "ff34195f-6e77-8f9b-9134-8f476b036afd",
-      "firstName": "Priyanka",
-      "lastName": "R."
     },
-    "checks": [
-      {
-        "guid": "b6a42426-70e1-28f9-d195-a68616ba5676",
-        "displayNumber": "1",
-        "openedDate": "2026-09-05T03:40:44.000+0000",
-        "closedDate": "2026-09-05T05:15:47.000+0000",
-        "voided": false,
-        "paymentStatus": "CLOSED",
-        "amount": 80,
-        "taxAmount": 6.6,
-        "totalAmount": 86.6,
-        "appliedServiceCharges": [],
-        "selections": [
-          {
-            "guid": "3592e22d-9167-f367-fef5-098709b1786f",
-            "displayName": "Old fashioned",
-            "quantity": 4,
-            "preDiscountPrice": 64,
-            "price": 64,
-            "voided": false,
-            "salesCategory": {
-              "guid": "1ea92b0b-663f-b7dd-1114-69d4a16f1864",
-              "name": "Cocktails"
-            }
-          },
-          {
-            "guid": "d7fa9f79-a284-ae8a-8167-c704d5bd244c",
-            "displayName": "Draft lager",
-            "quantity": 2,
-            "preDiscountPrice": 16,
-            "price": 16,
-            "voided": false,
-            "salesCategory": {
-              "guid": "22a92ef7-fddb-6ce8-d789-d7ecce1bae37",
-              "name": "Beer"
-            }
-          }
-        ],
-        "payments": [
-          {
-            "guid": "f960faa0-03d7-f567-98a9-82ada7d473d2",
-            "type": "CREDIT",
-            "amount": 86.6,
-            "tipAmount": 16,
-            "cardType": "VISA",
-            "last4Digits": "9805"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "guid": "4358088e-912d-0090-f6dd-48ac4da228ef",
-    "businessDate": 20260904,
-    "openedDate": "2026-09-05T04:30:00.000+0000",
-    "closedDate": "2026-09-05T04:31:00.000+0000",
-    "voided": true,
-    "numberOfGuests": 0,
-    "table": {
-      "guid": "tbl_c6e9d065",
-      "name": "21"
-    },
-    "server": null,
-    "checks": []
-  }
+    {
+        "guid": "4358088e-912d-0090-f6dd-48ac4da228ef",
+        "businessDate": 20260904,
+        "openedDate": "2026-09-05T04:30:00.000+0000",
+        "closedDate": "2026-09-05T04:31:00.000+0000",
+        "voided": true,
+        "numberOfGuests": 0,
+        "table": {
+            "guid": "tbl_c6e9d065",
+            "name": "21"
+        },
+        "server": null,
+        "checks": []
+    }
 ]

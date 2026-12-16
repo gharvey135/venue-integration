@@ -2,7 +2,7 @@
 
 Reservations-to-POS reconciliation for a nightclub group. Pulls TableList reservations and POS checks (Union at Luna Rooftop, Toast at The Lobby Social Bar), matches each reservation to its check with a deterministic scoring engine, and produces the four reports the owners actually read: table minimums, no-show and late-arrival rates, revenue by section and host station, and deposit reconciliation.
 
-**Run it:** `npm ci && npm run demo` (Node 22.13+, no API keys, no other services). **What it proves:** a full integration pipeline (retrying HTTP client, two POS adapters behind one interface, SQLite store with idempotent upserts, explainable matcher, 117 offline tests) in TypeScript with zero runtime dependencies.
+**Run it:** `npm ci && npm run demo` (Node 22.13+, no API keys, no other services). **What it proves:** a full integration pipeline (retrying HTTP client, two POS adapters behind one interface, SQLite store with idempotent upserts, explainable matcher, 121 offline tests) in TypeScript with zero runtime dependencies.
 
 Status: in active use at the author's venues. POS adapters run against real APIs where credentials exist, and against recorded fixtures in this repo so the whole pipeline runs offline. The fixture night is synthetic (fictional guests, plausible numbers).
 
@@ -118,7 +118,7 @@ Both POS clients implement one `PosAdapter` interface (`listClosedChecks(busines
 git clone https://github.com/gharvey135/venue-integration && cd venue-integration
 npm ci
 npm run demo                  # sync + match + both reports on the recorded night
-npm test                      # 117 offline tests
+npm test                      # 121 offline tests
 npm run typecheck
 ```
 
@@ -190,7 +190,7 @@ src/
   reports/               tableMinimums, nightly, render (text / json / csv)
 fixtures/                recorded-style pages for luna (TableList + Union) and lobby (TableList + Toast)
 config/venues/           luna.json, lobby.json
-tests/                   117 vitest tests, all offline, SQLite in memory
+tests/                   121 vitest tests, all offline, SQLite in memory
 docs/                    ARCHITECTURE.md, DATA-MODEL.md, field-notes.md
 ```
 

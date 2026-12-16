@@ -10,6 +10,16 @@ export function normalizeToastTimestamp(value: string): string {
   return fixed;
 }
 
+/** Payments that actually took money. A re-run card leaves a VOIDED payment beside the CAPTURED one. */
+const VALID_PAYMENT_STATUSES: ReadonlySet<string> = new Set(["AUTHORIZED", "CAPTURED", "PAID", "CLOSED"]);
+
+function takenPayments(check: ToastCheck): ToastPayment[] {
+  return check.payments.filter((p) => {
+    if (!p.paymentStatus) throw new NormalizeError(`Toast payment ${p.guid} on check ${check.guid} has no paymentStatus`);
+    return VALID_PAYMENT_STATUSES.has(p.paymentStatus);
+  });
+}
+
 function tenderType(payment: ToastPayment): TenderType {
   switch (payment.type) {
     case "CREDIT":
@@ -54,14 +64,24 @@ export function normalizeToastOrder(order: ToastOrder, venue: VenueConfig): Chec
         totalCents: dollarsToCents(s.price),
         category: s.salesCategory?.name ?? null,
       }));
-    const tenders: Tender[] = check.payments.map((p) => ({
+    const payments = takenPayments(check);
+    const tenders: Tender[] = payments.map((p) => ({
       type: tenderType(p),
       amountCents: dollarsToCents(p.amount),
       label: tenderLabel(p),
     }));
-    const serviceChargeCents = check.appliedServiceCharges.reduce((sum, sc) => sum + dollarsToCents(sc.chargeAmount), 0);
-    const tipCents = check.payments.reduce((sum, p) => sum + dollarsToCents(p.tipAmount ?? 0), 0);
-    const subtotalCents = dollarsToCents(check.amount);
+    // Gratuity-flagged charges are server compensation and sit outside check.amount.
+    // Non-gratuity charges (the card surcharge) are already inside check.amount,
+    // so they come out of net sales and must not be added to the total again.
+    let serviceChargeCents = 0;
+    let surchargeCents = 0;
+    for (const sc of check.appliedServiceCharges) {
+      if (sc.gratuity) serviceChargeCents += dollarsToCents(sc.chargeAmount);
+      else surchargeCents += dollarsToCents(sc.chargeAmount);
+    }
+    const tipCents = payments.reduce((sum, p) => sum + dollarsToCents(p.tipAmount ?? 0), 0);
+    const amountCents = dollarsToCents(check.amount);
+    const subtotalCents = amountCents - surchargeCents;
     const taxCents = dollarsToCents(check.taxAmount);
 
     return {
@@ -77,7 +97,7 @@ export function normalizeToastOrder(order: ToastOrder, venue: VenueConfig): Chec
       taxCents,
       serviceChargeCents,
       tipCents,
-      totalCents: subtotalCents + taxCents + serviceChargeCents + tipCents,
+      totalCents: amountCents + taxCents + serviceChargeCents + tipCents,
       serverName,
       items,
       tenders,
