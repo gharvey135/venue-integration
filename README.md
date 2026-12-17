@@ -12,7 +12,16 @@ Every Saturday morning the two of us want to know whether last night's bottle-se
 
 ## Running in production at The Lobby
 
-This repo answers the morning-after questions. Alongside it, The Lobby Social Bar in Austin runs three tools I built and host, which guests and staff use during service. Their code is in private repos because it holds the venue's configuration and gates the staff pages; I'm happy to walk through it.
+This repo answers the morning-after questions. Alongside it, The Lobby Social Bar in Austin runs three tools I built and host, which guests and staff use during service.
+
+| Tool | Live | Code |
+|---|---|---|
+| Table booking | [lobby-booking…/book](https://lobby-booking.plain-wood-cd17.workers.dev/book) | [lobby-booking](https://github.com/gharvey135/lobby-booking) |
+| Waitlist (guests) | [lobby-booking…/waitlist](https://lobby-booking.plain-wood-cd17.workers.dev/waitlist) | same repo |
+| Waitlist (staff, passcode) | [lobby-booking…/waitlist-staff](https://lobby-booking.plain-wood-cd17.workers.dev/waitlist-staff) | same repo |
+| Live table spend (managers) | Not linked: it shows live sales and staff names | [lobby-closeout-notifier](https://github.com/gharvey135/lobby-closeout-notifier) (`worker/`) |
+
+> The booking and waitlist pages are live and write to the venue's real systems. Browse freely, but please don't confirm a booking or join the waitlist. To click all the way through, run `npm run dev:mock` in the `lobby-booking` repo, which uses a pretend TableList.
 
 <img src="docs/img/lobby-booking.jpg" alt="The Lobby table booking page, step 1: pick a night and tables on the floor map" width="300" align="right">
 
