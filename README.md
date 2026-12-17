@@ -10,6 +10,26 @@ Status: in active use at the author's venues. POS adapters run against real APIs
 
 Every Saturday morning the two of us want to know whether last night's bottle-service tables hit their minimums, who no-showed on a deposit, and which section made the money. TableList knows who booked; the POS knows who paid; neither knows about the other, so a host used to reconcile them by hand from two printouts.
 
+## Running in production at The Lobby
+
+This repo answers the morning-after questions. Alongside it, The Lobby Social Bar in Austin runs three tools I built and host, which guests and staff use during service. Their code is in private repos because it holds the venue's configuration and gates the staff pages; I'm happy to walk through it.
+
+<img src="docs/img/lobby-booking.jpg" alt="The Lobby table booking page, step 1: pick a night and tables on the floor map" width="300" align="right">
+
+**Table booking (guests).** A phone page a guest opens from a text: pick a night, tap one or more tables on the real floor map, enter name, phone and party size, and the reservation is created directly in TableList. There's no app, no login and no online payment, and staff don't re-type anything. Things the TableList API forced into the design:
+- TableList doesn't prevent double bookings (the venue's own history has two reservations on one table on the same night), so the page checks the night's reservations before creating a booking and again after.
+- TableList has no endpoint that lists a venue's tables, and each table has two sets of IDs, so the floor plan lives in config and the page works out which IDs a night uses from that night's existing reservations.
+- There's no sandbox, so the mode switch fails safe: any value other than `live` means mock, and a missing setting can never write to the real account.
+- Several tables can be booked as one reservation. If one is taken mid-booking, nothing is booked, the guest is told which one, and everything they typed is kept.
+
+**Waitlist (guests and staff).** On a sold-out night a guest joins the waitlist for that night. Staff see tonight's list and future nights, with a live wait timer and remove-with-undo, behind a passcode. Entries are never deleted, only marked, so the history survives.
+
+**Live table spend (managers).** A phone page used during service that shows what each bottle-service table has spent so far from Toast: table, server, bottles and total, refreshed every minute, with arrows to change the night. It applies the same Toast money rules as this repo's adapter: the subtotal on an open tab leaves out the card surcharge, and the page says so.
+
+All three run on Cloudflare Workers, with D1 for storage. API keys are Worker secrets and never reach the browser. The booking page has 34 automated tests, run against the mock.
+
+<br clear="right">
+
 ## Demo output
 
 `npm run demo` runs sync, match, and both reports for the recorded Friday night at Luna (business date 2026-09-04: 28 reservations, 40 checks). Pasted verbatim:
