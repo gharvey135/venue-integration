@@ -17,9 +17,8 @@ This repo answers the morning-after questions. Alongside it, The Lobby Social Ba
 | Tool | Live | Code |
 |---|---|---|
 | Table booking | [lobby-booking…/book](https://lobby-booking.plain-wood-cd17.workers.dev/book) | [lobby-booking](https://github.com/gharvey135/lobby-booking) |
-| Waitlist (guests) | [lobby-booking…/waitlist](https://lobby-booking.plain-wood-cd17.workers.dev/waitlist) | same repo |
-| Waitlist (staff, passcode) | [lobby-booking…/waitlist-staff](https://lobby-booking.plain-wood-cd17.workers.dev/waitlist-staff) | same repo |
-| Live table spend (managers) | Not linked: it shows live sales and staff names | [lobby-closeout-notifier](https://github.com/gharvey135/lobby-closeout-notifier) (`worker/`) |
+| Waitlist | [lobby-booking…/waitlist](https://lobby-booking.plain-wood-cd17.workers.dev/waitlist) | same repo |
+| Live table spend (managers) | [One-night sample (Sat Oct 31, 2026)](https://georgia-sa-portfolio.vercel.app/samples/lobby-table-spend.html): the live page is private because it shows live sales | private |
 
 > The booking and waitlist pages are live and write to the venue's real systems. Browse freely, but please don't confirm a booking or join the waitlist. To click all the way through, run `npm run dev:mock` in the `lobby-booking` repo, which uses a pretend TableList.
 
